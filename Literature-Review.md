@@ -1,0 +1,77 @@
+# Policy Analysis
+
+[Quantifying Permissiveness of Access Control Policies](https://dl.acm.org/doi/10.1145/3510003.3510233), ICSE 2202
+
+**Authors**: William Eiers, Ganesh Sankaran, Albert Li, Emily O'Mahony, Benjamin Prince, Tevfik Bultan
+
+_This approach proposes quantitative analysis of AWS IAM/Azure policies allowing to count the number of requests a given policy permits. A policy is converted to a SMT encoding (resembling boolean formulae), that allows comparing policies (e.g., via implication). Further, a model counting SMT solver (ABC) is used to enumerate the number of requests a policy permits. This also allows to quantify the relative permissiveness between policies, e.g., if |P<sub>1</sub>| and |P<sub>2</sub>|, specifies the number of requests that policies P<sub>1</sub> and P<sub>2</sub> allow, then |P<sub>1</sub> ∧ ¬P<sub>2</sub>| is the number of requests allowed by P<sub>1</sub> but not P<sub>2</sub>._
+
+_The implementation of this approach is available via the [Quacky](https://github.com/vlab-cs-ucsb/quacky) tool._
+
+_[Talk Recording](https://drive.google.com/file/d/1BMeZLGwpLAZecY0LijpwV38OskGI7rwS/view)_
+
+_[Tool Paper](https://dl.acm.org/doi/10.1145/3551349.3559530)_
+
+***
+
+[Quantitative Policy Repair for Access Control on the Cloud](https://dl.acm.org/doi/10.1145/3597926.3598078), ISSTA 2023
+
+**Authors**:  William Eiers, Ganesh Sankaran, Tevfik Bultan
+
+_This approach builds on the idea that policy permissiveness can be quantified (as [above](https://dl.acm.org/doi/10.1145/3510003.3510233)). It is assumed that a given policy has **permissive bound** and **must-allow requests**. A permissive bound is the maximal number of distinct requests a policy can permit, whereas must-allow requests correspond to a set of requests that should be allowed no matter what. In effect these concepts specify the lower and upper bounds for a policy. A policy, that allows more requests than its associated permissive bound is deemed overly permissive and needs to be repaired. This process breaks the policy into corresponding components (focusing on components that permit most requests) and restrict those components, generating a policy with a lower bound. The repair is guided by must-allow requests and permissiveness bound. A repair is rejected if must-allow requests are not permitted or permissiveness bound is greater than expected. Repair itself can be done in different ways, but one that has been outlined is using must-allow requests as examples from  which a more restrictive regular expressions are generated._
+
+ ***
+
+[Ambit: Verification of Azure RBAC](https://dl.acm.org/doi/10.1145/3605763.3625242), CCSW 2023
+
+**Authors**: Matija Kuprešanin, Pavle Subotić
+
+_This paper focuses on automatic verification of RBAC policies (with a specific focus on Azure RBAC). Overall, provided that security boundaries of the system are provided at input this system aims to verify that a change to a security policy does not violate security boundaries of the system. This is done by encoding security boundaries and system changes (policies) as an SMT problem and then using an off-the-shelf SMT solver (Z3) to do the verification. The technique has been implemented in the tool called Ambit (although I have not found this implementation, perhaps it is not publicly available)._
+
+ ***
+
+[A Formal Approach for the Verification of AWS IAM Access Control Policies](https://link.springer.com/chapter/10.1007/978-3-319-67262-5_5), ESOCC 2017
+
+**Authors**: Ehtesham Zahoor, Zubaria Asma and Olivier Perrin
+
+_This paper proposes approach for automatic verification of AWS IAM policies using [event calculus](https://en.wikipedia.org/wiki/Event_calculus). This work focuses on ABAC and is an extension on previous work that was applied to XACML. Overall, the policies are modeled using event calculus and verified with respect to conflicts (such as policies permitting and accepting same events). The model also uses temporal constraints for modeling. While the approach focuses on event calculus, it is perhaps not directly applicable to our work, but may be interesting for future work_
+
+ ***
+[Automatically Reducing Privilege for Access Control Policies](https://dl.acm.org/doi/10.1145/3689738), OOPSLA 2024
+
+**Authors**: Loris D'Antoni, Shuo Ding, Amit Goel, Mathangi Ramesh, Neha Rungta, Chungha Sung
+
+_This paper focuses on refinement of AWS IAM security policies based on observed (and assumed valid) behaviours. That is, given a (potentially overly permissive) IAM policy P and a set of valid traces, this approach synthesises policy P' that better abides to the principle of least privilege, while still fitting all observed behaviours._
+
+_In addition to policy synthesis this approach aims to preserve readability of the modified policies in that they should be syntactically similar to the input policy. To accommodate readability, this technique does not add new statements, and instead, phrases the problem as finding the least permissive predicates. While the problem of finding the least permissive predicate is phrased as a lattice problem, with partial order used to arrive at the desired predicate. The paper therefore mostly focuses on providing lattices for all supported predicates (fairly formally). Talk recording (below) gives a good overview of the approach while omitting many formal details._
+
+_The tool seems to be closed-source and not openly available._
+
+_[Video](https://www.youtube.com/watch?v=yAQsJAI3NNk)_
+
+***
+
+[Projective Model Counting for IP Addresses in Access Control Policies](https://ieeexplore.ieee.org/document/10918556)
+
+[Semantic-based Automated Reasoning for AWS Access Policies Using SMT (Zelkova)](https://ieeexplore.ieee.org/document/8602994)
+
+[Detecting Anomalous Misconfigurations in AWS Identity and Access Management Policies](https://dl.acm.org/doi/10.1145/3560810.3564264)
+
+[Cedar: A New Language for Expressive, Fast, Safe, and Analyzable Authorization (Cedar paper)](https://dl.acm.org/doi/10.1145/3649835)
+
+[Block public access: trust safety verification of access control policies](https://dl.acm.org/doi/10.1145/3368089.3409728)
+
+[GRASP: Hardening Serverless Applications through Graph Reachability Analysis of Security Policies](https://dl.acm.org/doi/10.1145/3589334.3645436)
+
+[Formally Verified Cloud-Scale Authorization](https://ieeexplore.ieee.org/document/11029876)
+
+[Probabilistic Access Policies with Automated Reasoning Support](https://dl.acm.org/doi/10.1007/978-3-031-65633-0_20)
+
+[Cloud Resource Protection via Automated Security Property Reasoning](https://dl.acm.org/doi/10.1145/3691620.3695279)
+
+[Automated Verification of Access Control Policies](https://sites.cs.ucsb.edu/~bultan/publications/tech-report04.pdf)
+
+[Analyzing XACML policies using answer set programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5)
+
+[Automated verification of access control policies using a SAT solver](https://link.springer.com/article/10.1007/s10009-008-0087-9)
+
