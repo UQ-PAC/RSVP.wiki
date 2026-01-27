@@ -74,11 +74,21 @@ boundaries._
 
 ***
 
+[Automated Verification of Access Control Policies](https://sites.cs.ucsb.edu/~bultan/publications/tech-report04.pdf), ICSE 2025
+
+**Authors**: Aleks Chakarov et al.
+
+_An experience paper that describes challenges and technical solutions in moving from a Java-based 
+authorization platform into an equivalent implementation using Dafny._
+  + Re-implementing a Java-based authorization language in Dafny that automates SMT solving
+  + Developing a compiler from Dafny (verified) back to Java
+  + Testing methodology of the above (using differential testing)
+
+***
+
 [Projective Model Counting for IP Addresses in Access Control Policies](https://ieeexplore.ieee.org/document/10918556)
 
 [Detecting Anomalous Misconfigurations in AWS Identity and Access Management Policies](https://dl.acm.org/doi/10.1145/3560810.3564264)
-
-[Cedar: A New Language for Expressive, Fast, Safe, and Analyzable Authorization (Cedar paper)](https://dl.acm.org/doi/10.1145/3649835)
 
 [Block public access: trust safety verification of access control policies](https://dl.acm.org/doi/10.1145/3368089.3409728)
 
@@ -89,8 +99,6 @@ boundaries._
 [Probabilistic Access Policies with Automated Reasoning Support](https://dl.acm.org/doi/10.1007/978-3-031-65633-0_20)
 
 [Cloud Resource Protection via Automated Security Property Reasoning](https://dl.acm.org/doi/10.1145/3691620.3695279)
-
-[Automated Verification of Access Control Policies](https://sites.cs.ucsb.edu/~bultan/publications/tech-report04.pdf)
 
 [Analyzing XACML policies using answer set programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5)
 
