@@ -1,5 +1,3 @@
-## Policy Languages
-
 + [REGO (Open Policy Agent)](https://www.openpolicyagent.org/docs/policy-language)
 + [Sentinel](https://developer.hashicorp.com/sentinel/docs/language)
 + [Cedar](https://www.cedarpolicy.com/en)

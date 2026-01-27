@@ -1,5 +1,3 @@
-## Benchmarking
-
 [Security Policy Evaluation Framework](https://github.com/gravitational/policy-languages-framework)
 
 _The Security Policy Evaluation Framework is a testing and benchmarking system designed to evaluate the robustness and correctness of various authorization policy engines (REGO, Cedar, OpenFGA)_
