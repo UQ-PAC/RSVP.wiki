@@ -4,7 +4,14 @@
 
 **Authors**: William Eiers, Ganesh Sankaran, Albert Li, Emily O'Mahony, Benjamin Prince, Tevfik Bultan
 
-_This approach proposes quantitative analysis of AWS IAM/Azure policies allowing to count the number of requests a given policy permits. A policy is converted to a SMT encoding (resembling boolean formulae), that allows comparing policies (e.g., via implication). Further, a model counting SMT solver (ABC) is used to enumerate the number of requests a policy permits. This also allows to quantify the relative permissiveness between policies, e.g., if |P<sub>1</sub>| and |P<sub>2</sub>|, specifies the number of requests that policies P<sub>1</sub> and P<sub>2</sub> allow, then |P<sub>1</sub> ∧ ¬P<sub>2</sub>| is the number of requests allowed by P<sub>1</sub> but not P<sub>2</sub>._
+_This approach proposes quantitative analysis of AWS IAM/Azure policies allowing to count the 
+number of requests a given policy permits. A policy is converted to a SMT encoding (resembling 
+boolean formulae), that allows comparing policies (e.g., via implication). Further, a model 
+counting SMT solver (ABC) is used to enumerate the number of requests a policy permits. 
+This also allows to quantify the relative permissiveness between policies, 
+e.g., if |P<sub>1</sub>| and |P<sub>2</sub>|, specifies the number of requests that 
+policies P<sub>1</sub> and P<sub>2</sub> allow, then |P<sub>1</sub> ∧ ¬P<sub>2</sub>| is 
+the number of requests allowed by P<sub>1</sub> but not P<sub>2</sub>._
 
 _The implementation of this approach is available via the [Quacky](https://github.com/vlab-cs-ucsb/quacky) tool._
 
@@ -51,9 +58,21 @@ _[Video](https://www.youtube.com/watch?v=yAQsJAI3NNk)_
 
 ***
 
-[Projective Model Counting for IP Addresses in Access Control Policies](https://ieeexplore.ieee.org/document/10918556)
+[Semantic-based Automated Reasoning for AWS Access Policies Using SMT](https://ieeexplore.ieee.org/document/8602994)
 
-[Semantic-based Automated Reasoning for AWS Access Policies Using SMT (Zelkova)](https://ieeexplore.ieee.org/document/8602994)
+_The paper describes Zelkova, an internal AWS tool that converts AWS IAM policies into 
+SMT and then uses a solver to validate input policies. Typically, this involves comparing 
+an actual SMT formula obtained from a policy in question with a reference formula generated 
+from some other policy that describes security boundaries._
+
+_Encoding of the policies is fairly involved, and uses a combination of string, regular expression, 
+bit vector, and integer comparison theories. Because of the language design, however, it does not
+need to encode relations. One of the biggest questions, however, is how to obtain security 
+boundaries._
+
+***
+
+[Projective Model Counting for IP Addresses in Access Control Policies](https://ieeexplore.ieee.org/document/10918556)
 
 [Detecting Anomalous Misconfigurations in AWS Identity and Access Management Policies](https://dl.acm.org/doi/10.1145/3560810.3564264)
 
