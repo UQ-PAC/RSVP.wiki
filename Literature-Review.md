@@ -58,7 +58,9 @@ _[Video](https://www.youtube.com/watch?v=yAQsJAI3NNk)_
 
 ***
 
-[Semantic-based Automated Reasoning for AWS Access Policies Using SMT](https://ieeexplore.ieee.org/document/8602994)
+[Semantic-based Automated Reasoning for AWS Access Policies Using SMT](https://ieeexplore.ieee.org/document/8602994), FMCAD 2018
+
+**Authors**: John Backes, Pauline Bolignano, Byron Cook, Catherine Dodge, Andrew Gacek and Kasper Luckow
 
 _The paper describes Zelkova, an internal AWS tool that converts AWS IAM policies into 
 SMT and then uses a solver to validate input policies. Typically, this involves comparing 
