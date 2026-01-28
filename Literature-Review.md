@@ -160,3 +160,7 @@ use anomaly detection.
 [CloudSec: An Extensible Automated Reasoning Framework for Cloud Security Policies](https://link.springer.com/chapter/10.1007/978-3-031-56950-0_23)
 
 [Implement Security Analysis of Access Control Policy Based on Constraint by SMT](https://ieeexplore.ieee.org/document/9824517)
+
+[Modeling the AWS authorization engine](https://www.amazon.science/publications/modeling-the-aws-authorization-engine)
+
+[Stratified abstraction of access control policies](https://www.amazon.science/publications/stratified-abstraction-of-access-control-policies)
