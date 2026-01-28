@@ -118,7 +118,19 @@ Verification of properties, such as policy subsumption, employing the use of a S
 
 ***
 
-[Projective Model Counting for IP Addresses in Access Control Policies](https://ieeexplore.ieee.org/document/10918556)
+[Projective Model Counting for IP Addresses in Access Control Policies](https://ieeexplore.ieee.org/document/10918556), FMCAD 2024
+
+**Authors**: Loris D'Antoni et al.
+
+This work builds on top of [Block Public Access (BPA)](https://dl.acm.org/doi/10.1145/3368089.3409728) that reasons 
+that grants access to small number of (domain-specific) trusted entities. When reasoning about IP
+addresses, this becomes difficult as a company may have a large collection of IP addresses, which in turn
+can make a trusted policy look like a public (untrusted) one. To solve this issue this paper develops
+an efficient SMT encoding for IP addresses that computes
+equivalence classes of IP addresses and the sizes of each class. This eliminates the
+need for expensive model counting.
+
+***
 
 [Detecting Anomalous Misconfigurations in AWS Identity and Access Management Policies](https://dl.acm.org/doi/10.1145/3560810.3564264)
 
