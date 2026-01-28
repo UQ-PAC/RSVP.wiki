@@ -74,7 +74,7 @@ boundaries._
 
 ***
 
-[Automated Verification of Access Control Policies](https://sites.cs.ucsb.edu/~bultan/publications/tech-report04.pdf), ICSE 2025
+[Formally Verified Cloud-Scale Authorization](https://ieeexplore.ieee.org/document/11029876), ICSE 2025
 
 **Authors**: Aleks Chakarov et al.
 
@@ -154,3 +154,4 @@ use anomaly detection.
 
 [Analyzing XACML policies using answer set programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5)
 
+[Automated Verification of Access Control Policies](https://sites.cs.ucsb.edu/~bultan/publications/tech-report04.pdf)
