@@ -146,8 +146,6 @@ use anomaly detection.
 
 [GRASP: Hardening Serverless Applications through Graph Reachability Analysis of Security Policies](https://dl.acm.org/doi/10.1145/3589334.3645436)
 
-[Formally Verified Cloud-Scale Authorization](https://ieeexplore.ieee.org/document/11029876)
-
 [Probabilistic Access Policies with Automated Reasoning Support](https://dl.acm.org/doi/10.1007/978-3-031-65633-0_20)
 
 [Cloud Resource Protection via Automated Security Property Reasoning](https://dl.acm.org/doi/10.1145/3691620.3695279)
