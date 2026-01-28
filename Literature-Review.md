@@ -158,3 +158,5 @@ use anomaly detection.
 
 [LEOPARD: Accelerating Cloud-based Access Control Policy Verification Using Logical Encoding Optimization
 ](https://ieeexplore.ieee.org/document/11215174)
+
+[CloudSec: An Extensible Automated Reasoning Framework for Cloud Security Policies](CloudSec: An Extensible Automated Reasoning Framework for Cloud Security Policies)
