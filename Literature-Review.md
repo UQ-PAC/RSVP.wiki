@@ -132,7 +132,7 @@ need for expensive model counting.
 
 ***
 
-[Detecting Anomalous Misconfigurations in AWS Identity and Access Management Policies](https://dl.acm.org/doi/10.1145/3560810.3564264)
+[Detecting Anomalous Misconfigurations in AWS Identity and Access Management Policies](https://dl.acm.org/doi/10.1145/3560810.3564264), CCSW 2022
 
 **Authors**: Thijs van Ede, Niek Khasuntev, Bas Steen and Andrea Continella
 
