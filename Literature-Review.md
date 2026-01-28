@@ -86,11 +86,33 @@ authorization platform into an equivalent implementation using Dafny._
 
 ***
 
+[Block public access: trust safety verification of access control policies](https://dl.acm.org/doi/10.1145/3368089.3409728), ESEC/FSE 2020
+
+**Authors**: Malik Bouchet et al.
+
+_The paper describes an approach to verify whether authorisation policies are sufficiently
+restrictive and allow access to the trusted principals only, i.e., block malicious
+requests. In a way, this approach is somewhat similar to prevention of injection-like vulnerabilities,
+where the details of the policies are specific enough to prevent uncontrolled wildcard expansion
+etc._
+
+_The notion of trust safety is based on trusted key-value pairs used to write policies. This is such
+that trusted keys/values is something that cannot be modified by the user and vice versa. Trusted
+context is specific to an application or a use case, but only needs to be established once. For
+instance, specific identifiers and principal names are trusted, whereas usernames containing wildcards
+are not._ 
+
+_Once the context of trusted keys/values is established, a policy can be encoded as an SMT formula.
+If a model for a formula using untrusted keys/values can be found, a policy is considered untrusted.
+Since SMT solving is expensive, the authors develop syntactic rewriting
+that eliminates trusted components from formulae in a sound manner, leading to smaller and more
+efficient policies._
+
+***
+
 [Projective Model Counting for IP Addresses in Access Control Policies](https://ieeexplore.ieee.org/document/10918556)
 
 [Detecting Anomalous Misconfigurations in AWS Identity and Access Management Policies](https://dl.acm.org/doi/10.1145/3560810.3564264)
-
-[Block public access: trust safety verification of access control policies](https://dl.acm.org/doi/10.1145/3368089.3409728)
 
 [GRASP: Hardening Serverless Applications through Graph Reachability Analysis of Security Policies](https://dl.acm.org/doi/10.1145/3589334.3645436)
 
