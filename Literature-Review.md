@@ -134,6 +134,16 @@ need for expensive model counting.
 
 [Detecting Anomalous Misconfigurations in AWS Identity and Access Management Policies](https://dl.acm.org/doi/10.1145/3560810.3564264)
 
+**Authors**: Thijs van Ede, Niek Khasuntev, Bas Steen and Andrea Continella
+
+The approach that aims to detect policy mis-configurations by modeling policies as a graph, that connects
+entities to policies, policies to actions, and actions to resources. The intuition is that an overly permissive
+policy will have many direct connections to allowed actions and overly restrictive will have many connections
+to disallowed. This approach then uses Node2Vec to create embeddings to each node in the graph and 
+use anomaly detection. 
+
+***
+
 [GRASP: Hardening Serverless Applications through Graph Reachability Analysis of Security Policies](https://dl.acm.org/doi/10.1145/3589334.3645436)
 
 [Formally Verified Cloud-Scale Authorization](https://ieeexplore.ieee.org/document/11029876)
