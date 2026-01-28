@@ -155,3 +155,6 @@ use anomaly detection.
 [Analyzing XACML policies using answer set programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5)
 
 [Automated Verification of Access Control Policies](https://sites.cs.ucsb.edu/~bultan/publications/tech-report04.pdf)
+
+[LEOPARD: Accelerating Cloud-based Access Control Policy Verification Using Logical Encoding Optimization
+](https://ieeexplore.ieee.org/document/11215174)
