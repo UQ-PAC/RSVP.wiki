@@ -1,6 +1,24 @@
 # Policy Analysis
 
-[Quantifying Permissiveness of Access Control Policies](https://dl.acm.org/doi/10.1145/3510003.3510233), ICSE 2202
+***
+
+**[Semantic-based Automated Reasoning for AWS Access Policies Using SMT](https://ieeexplore.ieee.org/document/8602994)***, FMCAD 2018
+
+**Authors**: John Backes, Pauline Bolignano, Byron Cook, Catherine Dodge, Andrew Gacek and Kasper Luckow
+
+_The paper describes Zelkova, an internal AWS tool that converts AWS IAM policies into
+SMT and then uses a solver to validate input policies. Typically, this involves comparing
+an actual SMT formula obtained from a policy in question with a reference formula generated
+from some other policy that describes security boundaries._
+
+_Encoding of the policies is fairly involved, and uses a combination of string, regular expression,
+bit vector, and integer comparison theories. Because of the language design, however, it does not
+need to encode relations. One of the biggest questions, however, is how to obtain security
+boundaries._
+
+***
+
+**[Quantifying Permissiveness of Access Control Policies](https://dl.acm.org/doi/10.1145/3510003.3510233)***, ICSE 2202
 
 **Authors**: William Eiers, Ganesh Sankaran, Albert Li, Emily O'Mahony, Benjamin Prince, Tevfik Bultan
 
@@ -19,13 +37,48 @@ _[Talk Recording](https://drive.google.com/file/d/1BMeZLGwpLAZecY0LijpwV38OskGI7
 
 _[Tool Paper](https://dl.acm.org/doi/10.1145/3551349.3559530)_
 
+
+***
+
+**[Automatically Reducing Privilege for Access Control Policies](https://dl.acm.org/doi/10.1145/3689738)***, OOPSLA 2024
+
+**Authors**: Loris D'Antoni, Shuo Ding, Amit Goel, Mathangi Ramesh, Neha Rungta, Chungha Sung
+
+_This paper focuses on refinement of AWS IAM security policies based on observed (and assumed valid) 
+behaviours. That is, given a (potentially overly permissive) IAM policy P and a set of valid traces, 
+this approach synthesises policy P' that better abides to the principle of least privilege, while 
+still fitting all observed behaviours._
+
+_In addition to policy synthesis this approach aims to preserve readability of the modified policies 
+in that they should be syntactically similar to the input policy. To accommodate readability, this 
+technique does not add new statements, and instead, phrases the problem as finding the least permissive 
+predicates. While the problem of finding the least permissive predicate is phrased as a lattice problem, 
+with partial order used to arrive at the desired predicate. The paper therefore mostly focuses on providing 
+lattices for all supported predicates (fairly formally). Talk recording (below) gives a good overview of the 
+approach while omitting many formal details._
+
+_The tool is not openly available._
+
+_[Video](https://www.youtube.com/watch?v=yAQsJAI3NNk)_
+
+***
 ***
 
 [Quantitative Policy Repair for Access Control on the Cloud](https://dl.acm.org/doi/10.1145/3597926.3598078), ISSTA 2023
 
 **Authors**:  William Eiers, Ganesh Sankaran, Tevfik Bultan
 
-_This approach builds on the idea that policy permissiveness can be quantified (as [above](https://dl.acm.org/doi/10.1145/3510003.3510233)). It is assumed that a given policy has **permissive bound** and **must-allow requests**. A permissive bound is the maximal number of distinct requests a policy can permit, whereas must-allow requests correspond to a set of requests that should be allowed no matter what. In effect these concepts specify the lower and upper bounds for a policy. A policy, that allows more requests than its associated permissive bound is deemed overly permissive and needs to be repaired. This process breaks the policy into corresponding components (focusing on components that permit most requests) and restrict those components, generating a policy with a lower bound. The repair is guided by must-allow requests and permissiveness bound. A repair is rejected if must-allow requests are not permitted or permissiveness bound is greater than expected. Repair itself can be done in different ways, but one that has been outlined is using must-allow requests as examples from  which a more restrictive regular expressions are generated._
+_This approach builds on the idea that [policy permissiveness can be quantified](https://dl.acm.org/doi/10.1145/3510003.3510233). 
+It is assumed that a given policy has **permissive bound** and **must-allow requests**. 
+A permissive bound is the maximal number of distinct requests a policy can permit, whereas must-allow 
+requests correspond to a set of requests that should be allowed no matter what. In effect these concepts 
+specify the lower and upper bounds for a policy. A policy, that allows more requests than its associated permissive 
+bound is deemed overly permissive and needs to be repaired. This process breaks the policy into corresponding 
+components (focusing on components that permit most requests) and restrict those components, generating a 
+policy with a lower bound. The repair is guided by must-allow requests and permissiveness bound. A repair 
+is rejected if must-allow requests are not permitted or permissiveness bound is greater than expected. Repair itself 
+can be done in different ways, but one that has been outlined is using must-allow requests as examples from  which 
+a more restrictive regular expressions are generated._
 
  ***
 
@@ -33,7 +86,12 @@ _This approach builds on the idea that policy permissiveness can be quantified (
 
 **Authors**: Matija Kuprešanin, Pavle Subotić
 
-_This paper focuses on automatic verification of RBAC policies (with a specific focus on Azure RBAC). Overall, provided that security boundaries of the system are provided at input this system aims to verify that a change to a security policy does not violate security boundaries of the system. This is done by encoding security boundaries and system changes (policies) as an SMT problem and then using an off-the-shelf SMT solver (Z3) to do the verification. The technique has been implemented in the tool called Ambit (although I have not found this implementation, perhaps it is not publicly available)._
+_This paper focuses on automatic verification of RBAC policies (with a specific focus on Azure RBAC). 
+Overall, provided that security boundaries of the system are provided at input this system aims to verify 
+that a change to a security policy does not violate security boundaries of the system. This is done by 
+encoding security boundaries and system changes (policies) as an SMT problem and then using an 
+off-the-shelf SMT solver (Z3) to do the verification. The technique has been implemented in the tool 
+called Ambit (although I have not found this implementation, perhaps it is not publicly available)._
 
  ***
 
@@ -41,36 +99,12 @@ _This paper focuses on automatic verification of RBAC policies (with a specific 
 
 **Authors**: Ehtesham Zahoor, Zubaria Asma and Olivier Perrin
 
-_This paper proposes approach for automatic verification of AWS IAM policies using [event calculus](https://en.wikipedia.org/wiki/Event_calculus). This work focuses on ABAC and is an extension on previous work that was applied to XACML. Overall, the policies are modeled using event calculus and verified with respect to conflicts (such as policies permitting and accepting same events). The model also uses temporal constraints for modeling. While the approach focuses on event calculus, it is perhaps not directly applicable to our work, but may be interesting for future work_
-
- ***
-[Automatically Reducing Privilege for Access Control Policies](https://dl.acm.org/doi/10.1145/3689738), OOPSLA 2024
-
-**Authors**: Loris D'Antoni, Shuo Ding, Amit Goel, Mathangi Ramesh, Neha Rungta, Chungha Sung
-
-_This paper focuses on refinement of AWS IAM security policies based on observed (and assumed valid) behaviours. That is, given a (potentially overly permissive) IAM policy P and a set of valid traces, this approach synthesises policy P' that better abides to the principle of least privilege, while still fitting all observed behaviours._
-
-_In addition to policy synthesis this approach aims to preserve readability of the modified policies in that they should be syntactically similar to the input policy. To accommodate readability, this technique does not add new statements, and instead, phrases the problem as finding the least permissive predicates. While the problem of finding the least permissive predicate is phrased as a lattice problem, with partial order used to arrive at the desired predicate. The paper therefore mostly focuses on providing lattices for all supported predicates (fairly formally). Talk recording (below) gives a good overview of the approach while omitting many formal details._
-
-_The tool seems to be closed-source and not openly available._
-
-_[Video](https://www.youtube.com/watch?v=yAQsJAI3NNk)_
-
-***
-
-[Semantic-based Automated Reasoning for AWS Access Policies Using SMT](https://ieeexplore.ieee.org/document/8602994), FMCAD 2018
-
-**Authors**: John Backes, Pauline Bolignano, Byron Cook, Catherine Dodge, Andrew Gacek and Kasper Luckow
-
-_The paper describes Zelkova, an internal AWS tool that converts AWS IAM policies into 
-SMT and then uses a solver to validate input policies. Typically, this involves comparing 
-an actual SMT formula obtained from a policy in question with a reference formula generated 
-from some other policy that describes security boundaries._
-
-_Encoding of the policies is fairly involved, and uses a combination of string, regular expression, 
-bit vector, and integer comparison theories. Because of the language design, however, it does not
-need to encode relations. One of the biggest questions, however, is how to obtain security 
-boundaries._
+_This paper proposes approach for automatic verification of AWS IAM policies using 
+[event calculus](https://en.wikipedia.org/wiki/Event_calculus). This work focuses on ABAC and is an 
+extension on previous work that was applied to XACML. Overall, the policies are modeled using event 
+calculus and verified with respect to conflicts (such as policies permitting and accepting same events). 
+The model also uses temporal constraints for modeling. While the approach focuses on event calculus, 
+it is perhaps not directly applicable to our work, but may be interesting for future work_
 
 ***
 
@@ -114,7 +148,11 @@ efficient policies._
 
 **Authors**: Graham Hughes, Tevfik Bultan
 
-Verification of properties, such as policy subsumption, employing the use of a SAT solver. Works with policies written in XACML (somewhat more complicated than Cedar). Includes discussion of how policies and policy combinations can be expressed as boolean logic formulae.
+_Verification of properties, such as policy subsumption, employing the use of a SAT solver. 
+Works with policies written in XACML (somewhat more complicated than Cedar). Includes 
+discussion of how policies and policy combinations can be expressed as boolean logic formulae.
+Due to SAT-based encoding (that does not include integer, string and other theories) this 
+approach is aimed to be lightweight but imprecise._
 
 ***
 
