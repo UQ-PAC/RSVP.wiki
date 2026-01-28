@@ -110,6 +110,14 @@ efficient policies._
 
 ***
 
+[Automated verification of access control policies using a SAT solver](https://link.springer.com/article/10.1007/s10009-008-0087-9), Int J Softw Tools Technol Transfer 10, 503–520 (2008)
+
+**Authors**: Graham Hughes, Tevfik Bultan
+
+Verification of properties, such as policy subsumption, employing the use of a SAT solver. Works with policies written in XACML (somewhat more complicated than Cedar). Includes discussion of how policies and policy combinations can be expressed as boolean logic formulae.
+
+***
+
 [Projective Model Counting for IP Addresses in Access Control Policies](https://ieeexplore.ieee.org/document/10918556)
 
 [Detecting Anomalous Misconfigurations in AWS Identity and Access Management Policies](https://dl.acm.org/doi/10.1145/3560810.3564264)
@@ -123,6 +131,4 @@ efficient policies._
 [Cloud Resource Protection via Automated Security Property Reasoning](https://dl.acm.org/doi/10.1145/3691620.3695279)
 
 [Analyzing XACML policies using answer set programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5)
-
-[Automated verification of access control policies using a SAT solver](https://link.springer.com/article/10.1007/s10009-008-0087-9)
 
