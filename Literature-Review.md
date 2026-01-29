@@ -1,8 +1,6 @@
 # Policy Analysis
 
-***
-
-**[Semantic-based Automated Reasoning for AWS Access Policies Using SMT](https://ieeexplore.ieee.org/document/8602994)***, FMCAD 2018
+#### [Semantic-based Automated Reasoning for AWS Access Policies Using SMT](https://ieeexplore.ieee.org/document/8602994)*, FMCAD 2018
 
 **Authors**: John Backes, Pauline Bolignano, Byron Cook, Catherine Dodge, Andrew Gacek and Kasper Luckow
 
@@ -18,7 +16,7 @@ boundaries._
 
 ***
 
-**[Quantifying Permissiveness of Access Control Policies](https://dl.acm.org/doi/10.1145/3510003.3510233)***, ICSE 2202
+#### [Quantifying Permissiveness of Access Control Policies](https://dl.acm.org/doi/10.1145/3510003.3510233)*, ICSE 2202
 
 **Authors**: William Eiers, Ganesh Sankaran, Albert Li, Emily O'Mahony, Benjamin Prince, Tevfik Bultan
 
@@ -39,7 +37,7 @@ _[Tool Paper](https://dl.acm.org/doi/10.1145/3551349.3559530)_
 
 ***
 
-**[Automatically Reducing Privilege for Access Control Policies](https://dl.acm.org/doi/10.1145/3689738)***, OOPSLA 2024
+#### [Automatically Reducing Privilege for Access Control Policies](https://dl.acm.org/doi/10.1145/3689738)*, OOPSLA 2024
 
 **Authors**: Loris D'Antoni, Shuo Ding, Amit Goel, Mathangi Ramesh, Neha Rungta, Chungha Sung
 
@@ -60,8 +58,7 @@ _The tool is not openly available._
 
 _[Video](https://www.youtube.com/watch?v=yAQsJAI3NNk)_
 
-
-**[Projective Model Counting for IP Addresses in Access Control Policies](https://ieeexplore.ieee.org/document/10918556)***, FMCAD 2024
+#### [Projective Model Counting for IP Addresses in Access Control Policies](https://ieeexplore.ieee.org/document/10918556)*, FMCAD 2024
 
 **Authors**: Loris D'Antoni et al.
 
@@ -75,8 +72,7 @@ need for expensive model counting.
 
 ***
 
-
-**[Stratified abstraction of access control policies](https://www.amazon.science/publications/stratified-abstraction-of-access-control-policies)***, CAV 2020
+#### [Stratified abstraction of access control policies](https://www.amazon.science/publications/stratified-abstraction-of-access-control-policies)***, CAV 2020
 
 **Authors**: John Backes et al. (Amazon)
 
@@ -99,7 +95,7 @@ _For the purposes of simplicity and explainability, the explanation can be made 
 ***
 ***
 
-[Quantitative Policy Repair for Access Control on the Cloud](https://dl.acm.org/doi/10.1145/3597926.3598078), ISSTA 2023
+#### [Quantitative Policy Repair for Access Control on the Cloud](https://dl.acm.org/doi/10.1145/3597926.3598078), ISSTA 2023
 
 **Authors**:  William Eiers, Ganesh Sankaran, Tevfik Bultan
 
@@ -117,7 +113,7 @@ a more restrictive regular expressions are generated._
 
  ***
 
-[Ambit: Verification of Azure RBAC](https://dl.acm.org/doi/10.1145/3605763.3625242), CCSW 2023
+#### [Ambit: Verification of Azure RBAC](https://dl.acm.org/doi/10.1145/3605763.3625242), CCSW 2023
 
 **Authors**: Matija Kuprešanin, Pavle Subotić
 
@@ -130,7 +126,7 @@ called Ambit (although I have not found this implementation, perhaps it is not p
 
  ***
 
-[A Formal Approach for the Verification of AWS IAM Access Control Policies](https://link.springer.com/chapter/10.1007/978-3-319-67262-5_5), ESOCC 2017
+#### [A Formal Approach for the Verification of AWS IAM Access Control Policies](https://link.springer.com/chapter/10.1007/978-3-319-67262-5_5), ESOCC 2017
 
 **Authors**: Ehtesham Zahoor, Zubaria Asma and Olivier Perrin
 
@@ -143,7 +139,7 @@ it is perhaps not directly applicable to our work, but may be interesting for fu
 
 ***
 
-[Formally Verified Cloud-Scale Authorization](https://ieeexplore.ieee.org/document/11029876), ICSE 2025
+#### [Formally Verified Cloud-Scale Authorization](https://ieeexplore.ieee.org/document/11029876), ICSE 2025
 
 **Authors**: Aleks Chakarov et al.
 
@@ -155,7 +151,7 @@ authorization platform into an equivalent implementation using Dafny._
 
 ***
 
-[Block public access: trust safety verification of access control policies](https://dl.acm.org/doi/10.1145/3368089.3409728), ESEC/FSE 2020
+#### [Block public access: trust safety verification of access control policies](https://dl.acm.org/doi/10.1145/3368089.3409728), ESEC/FSE 2020
 
 **Authors**: Malik Bouchet et al.
 
@@ -179,7 +175,7 @@ efficient policies._
 
 ***
 
-[Automated verification of access control policies using a SAT solver](https://link.springer.com/article/10.1007/s10009-008-0087-9), Int J Softw Tools Technol Transfer 10, 503–520 (2008)
+#### [Automated verification of access control policies using a SAT solver](https://link.springer.com/article/10.1007/s10009-008-0087-9), Int J Softw Tools Technol Transfer 10, 503–520 (2008)
 
 **Authors**: Graham Hughes, Tevfik Bultan
 
@@ -191,7 +187,8 @@ approach is aimed to be lightweight but imprecise._
 
 ***
 ￼
-[Detecting Anomalous Misconfigurations in AWS Identity and Access Management Policies](https://dl.acm.org/doi/10.1145/3560810.3564264), CCSW 2022
+
+#### [Detecting Anomalous Misconfigurations in AWS Identity and Access Management Policies](https://dl.acm.org/doi/10.1145/3560810.3564264), CCSW 2022
 
 **Authors**: Thijs van Ede, Niek Khasuntev, Bas Steen and Andrea Continella
 
@@ -203,7 +200,7 @@ use anomaly detection.
 
 ***
 
-[Modeling the AWS authorization engine](https://www.amazon.science/publications/modeling-the-aws-authorization-engine), FMCAD 2025
+#### [Modeling the AWS authorization engine](https://www.amazon.science/publications/modeling-the-aws-authorization-engine), FMCAD 2025
 
 **Authors**: Lee A. Barnett, Loris D’Antoni, Amit Goel, Rami Gökhan Kici, Neha Rungta Mary Southern and Chungha Sung
 
@@ -217,7 +214,7 @@ as well be tackled by solver-specific means._
 
 ***
 
-[GRASP: Hardening Serverless Applications through Graph Reachability Analysis of Security Policies](https://dl.acm.org/doi/10.1145/3589334.3645436), WWW 2024
+#### [GRASP: Hardening Serverless Applications through Graph Reachability Analysis of Security Policies](https://dl.acm.org/doi/10.1145/3589334.3645436), WWW 2024
 
 **Authors**: ￼Isaac Polinsky, ￼Pubali Datta, ￼Adam Bates and￼William Enck
 
@@ -232,7 +229,17 @@ _The [Grasp](https://github.com/wspr-ncsu/grasp) system has been implemented in 
 
 ***
 
-[Cloud Resource Protection via Automated Security Property Reasoning](https://dl.acm.org/doi/10.1145/3691620.3695279)
+#### [Cloud Resource Protection via Automated Security Property Reasoning](https://dl.acm.org/doi/10.1145/3691620.3695279), ASE 2024
+
+**Authors**: Zhixing Xu, Shengjian Guo, Oksana Tkachuk, Saeed Nejati, Niloofar Razavi, George Argyros
+
+A fairly high-level paper reasoning about a security practice when deploying and securing systems in the AWS Cloud
+environment. The paper also talks about ontology-based modeling of resources/attributes and their analysis using Zelkova 
+and Apache Jena (even though not much concrete details are provided).
+
+***
+
+### To Review
 
 [Analyzing XACML policies using answer set programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5)
 
@@ -245,5 +252,4 @@ _The [Grasp](https://github.com/wspr-ncsu/grasp) system has been implemented in 
 
 [Implement Security Analysis of Access Control Policy Based on Constraint by SMT](https://ieeexplore.ieee.org/document/9824517)
 
-
-
+[Reachability analysis for AWS-based networks](https://www.amazon.science/publications/reachability-analysis-for-aws-based-networks) 
