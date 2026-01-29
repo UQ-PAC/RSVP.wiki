@@ -1,4 +1,4 @@
-# Policy Analysis
+## Policy Analysis (excluding ML-based techniques)
 
 #### [Semantic-based Automated Reasoning for AWS Access Policies Using SMT](https://ieeexplore.ieee.org/document/8602994)*, FMCAD 2018
 
@@ -90,7 +90,6 @@ can be summarised as **u ∧ s** if a concrete user **u** is allowed to access a
 _For the purposes of simplicity and explainability, the explanation can be made imprecise (e.g., by excluding negation)._
 
 [Video](https://www.youtube.com/watch?v=TjSQ1P3tM2I&t=2590s)
-
 
 ***
 ***
@@ -241,15 +240,13 @@ and Apache Jena (even though not much concrete details are provided).
 
 ### To Review
 
-[Analyzing XACML policies using answer set programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5)
-
-[Automated Verification of Access Control Policies](https://sites.cs.ucsb.edu/~bultan/publications/tech-report04.pdf)
+[Analyzing XACML policies using answer set programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
 
 [LEOPARD: Accelerating Cloud-based Access Control Policy Verification Using Logical Encoding Optimization
-](https://ieeexplore.ieee.org/document/11215174)
+](https://ieeexplore.ieee.org/document/11215174), IWQoS 2025
 
-[CloudSec: An Extensible Automated Reasoning Framework for Cloud Security Policies](https://link.springer.com/chapter/10.1007/978-3-031-56950-0_23)
+[CloudSec: An Extensible Automated Reasoning Framework for Cloud Security Policies](https://link.springer.com/chapter/10.1007/978-3-031-56950-0_23), ACR 2024
 
-[Implement Security Analysis of Access Control Policy Based on Constraint by SMT](https://ieeexplore.ieee.org/document/9824517)
+[Implement Security Analysis of Access Control Policy Based on Constraint by SMT](https://ieeexplore.ieee.org/document/9824517), ICET 2022
 
-[Reachability analysis for AWS-based networks](https://www.amazon.science/publications/reachability-analysis-for-aws-based-networks) 
+[Reachability analysis for AWS-based networks](https://www.amazon.science/publications/reachability-analysis-for-aws-based-networks), CAV 2019 
