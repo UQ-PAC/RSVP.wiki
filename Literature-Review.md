@@ -80,7 +80,6 @@ _For the purposes of simplicity and explainability, the explanation can be made 
 [Video](https://www.youtube.com/watch?v=TjSQ1P3tM2I&t=2590s)
 
 ***
-***
 
 #### [Projective Model Counting for IP Addresses in Access Control Policies](https://ieeexplore.ieee.org/document/10918556), FMCAD 2024
 
