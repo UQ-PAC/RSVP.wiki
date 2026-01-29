@@ -190,7 +190,7 @@ Due to SAT-based encoding (that does not include integer, string and other theor
 approach is aimed to be lightweight but imprecise._
 
 ***
-
+￼
 [Detecting Anomalous Misconfigurations in AWS Identity and Access Management Policies](https://dl.acm.org/doi/10.1145/3560810.3564264), CCSW 2022
 
 **Authors**: Thijs van Ede, Niek Khasuntev, Bas Steen and Andrea Continella
@@ -200,6 +200,20 @@ entities to policies, policies to actions, and actions to resources. The intuiti
 policy will have many direct connections to allowed actions and overly restrictive will have many connections
 to disallowed. This approach then uses Node2Vec to create embeddings to each node in the graph and 
 use anomaly detection. 
+
+***
+
+[Modeling the AWS authorization engine](https://www.amazon.science/publications/modeling-the-aws-authorization-engine), FMCAD 2025
+
+**Authors**: Lee A. Barnett, Loris D’Antoni, Amit Goel, Rami Gökhan Kici, Neha Rungta Mary Southern and Chungha Sung
+
+This work builds on top of [Zelkova](https://ieeexplore.ieee.org/document/8602994) that can encode AWS IAM policies
+in SMT and perform verification using one of the available solvers. Zelkova on its own, however, targets individual
+policies that can make it difficult to reason about policy sets that cross account boundaries. To this end an approach
+and a DSL is proposed allowing to analyse interaction of multiple policies.
+
+In my understanding this approach is useful if one has a portfolio of solvers that use similar encoding, but this can 
+as well be tackled by solver-specific means.
 
 ***
 
@@ -220,6 +234,5 @@ use anomaly detection.
 
 [Implement Security Analysis of Access Control Policy Based on Constraint by SMT](https://ieeexplore.ieee.org/document/9824517)
 
-[Modeling the AWS authorization engine](https://www.amazon.science/publications/modeling-the-aws-authorization-engine)
 
 
