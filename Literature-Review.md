@@ -58,7 +58,7 @@ _The tool is not openly available._
 
 _[Video](https://www.youtube.com/watch?v=yAQsJAI3NNk)_
 
-#### [Projective Model Counting for IP Addresses in Access Control Policies](https://ieeexplore.ieee.org/document/10918556)*, FMCAD 2024
+#### [Projective Model Counting for IP Addresses in Access Control Policies](https://ieeexplore.ieee.org/document/10918556), FMCAD 2024
 
 **Authors**: Loris D'Antoni et al.
 
@@ -72,7 +72,7 @@ need for expensive model counting.
 
 ***
 
-#### [Stratified abstraction of access control policies](https://www.amazon.science/publications/stratified-abstraction-of-access-control-policies)***, CAV 2020
+#### [Stratified abstraction of access control policies](https://www.amazon.science/publications/stratified-abstraction-of-access-control-policies)*, CAV 2020
 
 **Authors**: John Backes et al. (Amazon)
 
