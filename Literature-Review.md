@@ -93,7 +93,6 @@ an efficient SMT encoding for IP addresses that computes
 equivalence classes of IP addresses and the sizes of each class. This eliminates the
 need for expensive model counting.
 
-
 #### [Quantitative Policy Repair for Access Control on the Cloud](https://dl.acm.org/doi/10.1145/3597926.3598078), ISSTA 2023
 
 **Authors**:  William Eiers, Ganesh Sankaran, Tevfik Bultan
@@ -237,6 +236,20 @@ and Apache Jena (even though not much concrete details are provided).
 
 ***
 
+
+#### [Reachability analysis for AWS-based networks](https://www.amazon.science/publications/reachability-analysis-for-aws-based-networks), CAV 2019
+
+**Authors**: John Backes et al.
+
+_This paper focuses on formal analysis of virtual cloud networks aiming to find mis-configurations 
+and potential vulnerabilities. While this work mainly focuses on networking, the key component of the
+analysis is reachability, e.g., a vital component might not be reachable (misconfiguration) or 
+sensitive component can be reachable from a public network (vulnerability). This also considers 
+various properties that might be interesting from the security perspective such as tags, 
+specific ip-ranges, ports and so on. The paper does not provide the details of the complete translation,
+but overall provides enough information so teh details can be worked out. 
+Equivalent analyses have been developed using Datalog, MonoSAT and Vampire._
+
 ### To Review
 
 [Analyzing XACML policies using answer set programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
@@ -248,4 +261,3 @@ and Apache Jena (even though not much concrete details are provided).
 
 [Implement Security Analysis of Access Control Policy Based on Constraint by SMT](https://ieeexplore.ieee.org/document/9824517), ICET 2022
 
-[Reachability analysis for AWS-based networks](https://www.amazon.science/publications/reachability-analysis-for-aws-based-networks), CAV 2019 

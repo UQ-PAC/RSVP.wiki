@@ -40,6 +40,13 @@ One way to accomplish such compliance checks is via SMT encoding
 While widely used at Amazon (based on publications), it is still unclear whether
 this approach can scale for the large policy sets or complicated conditions. Further, it may not be 
 cross-platform, e.g., whether other cloud providers have similar functionality it is unclear.
+Another approach to this problem is reachability-style analysis, where the system is represented 
+as an annotated graph or as a collection of relations that can be queried. The latter approach
+is especially useful when reasoning about networking properties (e.g., is database reachable, 
+can an attacker connect to a private subnet) but it can be extended to reason about more complex 
+properties that go beyond reachability queries. Some of these ideas has been explored 
+[here](https://www.amazon.science/publications/reachability-analysis-for-aws-based-networks) and 
+[here](https://dl.acm.org/doi/10.1145/3589334.3645436).
 
 #### Computing/Visualising Policy Dependencies
 
