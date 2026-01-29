@@ -215,7 +215,7 @@ as well be tackled by solver-specific means._
 
 #### [GRASP: Hardening Serverless Applications through Graph Reachability Analysis of Security Policies](https://dl.acm.org/doi/10.1145/3589334.3645436), WWW 2024
 
-**Authors**: ￼Isaac Polinsky, ￼Pubali Datta, ￼Adam Bates and￼William Enck
+**Authors**: ￼Isaac Polinsky, Pubali Datta, Adam Bates and William Enck
 
 _This paper performs analysis of AWS IAM policies in the context of serverless applications. The key idea
 behind this approach is to extract components from the policies (e.g., principals, resources) and construct
