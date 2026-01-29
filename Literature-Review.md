@@ -37,7 +37,6 @@ _[Talk Recording](https://drive.google.com/file/d/1BMeZLGwpLAZecY0LijpwV38OskGI7
 
 _[Tool Paper](https://dl.acm.org/doi/10.1145/3551349.3559530)_
 
-
 ***
 
 **[Automatically Reducing Privilege for Access Control Policies](https://dl.acm.org/doi/10.1145/3689738)***, OOPSLA 2024
@@ -60,6 +59,42 @@ approach while omitting many formal details._
 _The tool is not openly available._
 
 _[Video](https://www.youtube.com/watch?v=yAQsJAI3NNk)_
+
+
+**[Projective Model Counting for IP Addresses in Access Control Policies](https://ieeexplore.ieee.org/document/10918556)***, FMCAD 2024
+
+**Authors**: Loris D'Antoni et al.
+
+This work builds on top of [Block Public Access (BPA)](https://dl.acm.org/doi/10.1145/3368089.3409728) that reasons
+that grants access to small number of (domain-specific) trusted entities. When reasoning about IP
+addresses, this becomes difficult as a company may have a large collection of IP addresses, which in turn
+can make a trusted policy look like a public (untrusted) one. To solve this issue this paper develops
+an efficient SMT encoding for IP addresses that computes
+equivalence classes of IP addresses and the sizes of each class. This eliminates the
+need for expensive model counting.
+
+***
+
+
+**[Stratified abstraction of access control policies](https://www.amazon.science/publications/stratified-abstraction-of-access-control-policies)***, CAV 2020
+
+**Authors**: John Backes et al. (Amazon)
+
+_This paper presents an approach that allows to summarise a set of AWS IAM policies as concise predicates
+that provide an insight as to what a given policy allows and under what conditions. In a way, this paper
+provides a way to formally qualify a set of requests a policy can accept. In other words, these summaries
+or findings describe the crux of the policy behaviour._
+
+_The key idea behind this approach is that rather than enumerating all possible requests a policy accepts
+(which is computationally unfeasible), one can extract a set of relevant predicates from a policy and 
+reason about those predicates instead. For example, a policy that allows a user (**u**) access a particular subnet (**s**)
+can be summarised as **u ∧ s** if a concrete user **u** is allowed to access a concrete subnet **s** or 
+**s** if any user can access a concrete subnet **s** and so on._ 
+
+_For the purposes of simplicity and explainability, the explanation can be made imprecise (e.g., by excluding negation)._
+
+[Video](https://www.youtube.com/watch?v=TjSQ1P3tM2I&t=2590s)
+
 
 ***
 ***
@@ -156,20 +191,6 @@ approach is aimed to be lightweight but imprecise._
 
 ***
 
-[Projective Model Counting for IP Addresses in Access Control Policies](https://ieeexplore.ieee.org/document/10918556), FMCAD 2024
-
-**Authors**: Loris D'Antoni et al.
-
-This work builds on top of [Block Public Access (BPA)](https://dl.acm.org/doi/10.1145/3368089.3409728) that reasons 
-that grants access to small number of (domain-specific) trusted entities. When reasoning about IP
-addresses, this becomes difficult as a company may have a large collection of IP addresses, which in turn
-can make a trusted policy look like a public (untrusted) one. To solve this issue this paper develops
-an efficient SMT encoding for IP addresses that computes
-equivalence classes of IP addresses and the sizes of each class. This eliminates the
-need for expensive model counting.
-
-***
-
 [Detecting Anomalous Misconfigurations in AWS Identity and Access Management Policies](https://dl.acm.org/doi/10.1145/3560810.3564264), CCSW 2022
 
 **Authors**: Thijs van Ede, Niek Khasuntev, Bas Steen and Andrea Continella
@@ -201,4 +222,4 @@ use anomaly detection.
 
 [Modeling the AWS authorization engine](https://www.amazon.science/publications/modeling-the-aws-authorization-engine)
 
-[Stratified abstraction of access control policies](https://www.amazon.science/publications/stratified-abstraction-of-access-control-policies)
+
