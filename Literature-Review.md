@@ -207,19 +207,30 @@ use anomaly detection.
 
 **Authors**: Lee A. Barnett, Loris D’Antoni, Amit Goel, Rami Gökhan Kici, Neha Rungta Mary Southern and Chungha Sung
 
-This work builds on top of [Zelkova](https://ieeexplore.ieee.org/document/8602994) that can encode AWS IAM policies
+_This work builds on top of [Zelkova](https://ieeexplore.ieee.org/document/8602994) that can encode AWS IAM policies
 in SMT and perform verification using one of the available solvers. Zelkova on its own, however, targets individual
 policies that can make it difficult to reason about policy sets that cross account boundaries. To this end an approach
-and a DSL is proposed allowing to analyse interaction of multiple policies.
+and a DSL is proposed allowing to analyse interaction of multiple policies._
 
-In my understanding this approach is useful if one has a portfolio of solvers that use similar encoding, but this can 
-as well be tackled by solver-specific means.
+_In my understanding this approach is useful if one has a portfolio of solvers that use similar encoding, but this can 
+as well be tackled by solver-specific means._
 
 ***
 
-[GRASP: Hardening Serverless Applications through Graph Reachability Analysis of Security Policies](https://dl.acm.org/doi/10.1145/3589334.3645436)
+[GRASP: Hardening Serverless Applications through Graph Reachability Analysis of Security Policies](https://dl.acm.org/doi/10.1145/3589334.3645436), WWW 2024
 
-[Probabilistic Access Policies with Automated Reasoning Support](https://dl.acm.org/doi/10.1007/978-3-031-65633-0_20)
+**Authors**: ￼Isaac Polinsky, ￼Pubali Datta, ￼Adam Bates and￼William Enck
+
+_This paper performs analysis of AWS IAM policies in the context of serverless applications. The key idea
+behind this approach is to extract components from the policies (e.g., principals, resources) and construct
+a graph connecting nodes encoding different entities. Graph queries can then be used to identify relationships 
+between different components, e.g., can an attacker access a bucket and so on._
+
+_The [Grasp](https://github.com/wspr-ncsu/grasp) system has been implemented in Prolog and available via Github._
+
+[Short Video](https://www.youtube.com/watch?v=FKFLyympIwI)
+
+***
 
 [Cloud Resource Protection via Automated Security Property Reasoning](https://dl.acm.org/doi/10.1145/3691620.3695279)
 
