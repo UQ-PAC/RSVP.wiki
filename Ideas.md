@@ -43,8 +43,8 @@ cross-platform, e.g., whether other cloud providers have similar functionality i
 
 #### Computing/Visualising Policy Dependencies
 
-A security policy set in a cloud environment typically includes inter-policy dependencies. For instance, 
-a _permit_ policy can be augmented by a _forbid_ one. Furthermore, policies describing orthogonal sets
+A security policy set in a cloud environment typically includes inter-policy dependencies. For instance, permissiveness of an allow
+_permit_ policy can be reduce using a _forbid_ policy. Furthermore, policies describing orthogonal sets
 of permissions, can have resource-based dependencies (detailed example [here](https://www.amazon.science/publications/modeling-the-aws-authorization-engine)).
 Altering a security policy, thus, can have unintended consequences. A tool can, for instance list/visalise such dependencies.
 
