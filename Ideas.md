@@ -5,14 +5,13 @@
 + **Closed-world analysis**,  an analysis where the entity set is known and finite.
   This should make analysis more practical and scalable. A drawback of the approach is that the analysis
   result becomes invalid with the introduction of new principals or resources.
-+ **Established security boundaries*: for a system under analysis the set of security-related invariants 
++ **Established security boundaries**: for a system under analysis the set of security-related invariants 
   (that should hold during execution regardless of configurations) are known and available.
-+ **Available monitoring results**: RSVP does not tackle the question of monitoring "normal" behaviour 
-  of a system under analysis. Instead, it is assumed that system (or application events) tagged positive
-  or negative are available at input. 
-+ **Policy set available**: for a given application or system it is assumed that the initial set of policies.
-  This is a soft assumption, however, in teh absence of policies it can be assumed that the system either
-  forbids any behaviours or allows everything.
++ **Available monitoring results**: RSVP does not tackle the question of monitoring. 
+  Instead, it is assumed that system events (tagged positive or negative) are available as input. 
++ **Policy set available**: it is assumed that the initial set of policies is available for analysis.
+  This is a soft assumption, however, in the absence of policies it can be assumed that the system either
+  forbids any behaviours or allows everything. Policies can be synthesised from observed behaviours.
 
 
 ### Development Tools 
@@ -27,41 +26,37 @@
 #### Policy Set Consistency Checks
 
 Given a set of security policies _P_ we can identify and flag conflicts and redundancies within _P_.
-The notion of a _consistent_ policy set is yet to be formally developed, but it can be based on criteria
-of redundant functionality, for instance, a policy subsuming other policy can be removed. Notably, policies
-covering same functionality (either positive or negative) can be a part of the design (e.g., redundancy by 
-design). Since this counts towards intent and cannot be identified automatically, the tool should allow
-for annotations (perhaps even formal) to indicate such decisions and exclude that from the analysis.
+For instance, a policy subsuming other policy can be removed. Notably, policy redundancy can be intentional.
+Since such intent cannot be identified automatically, the tool should allow
+for annotations (perhaps even formal) to indicate such decisions and exclude exceptions from future analysis.
 
 #### Security Boundaries Compliance
 
-Given a set of security invariants (bounds) _A_ (potentially expressed as a set of policies) 
-a tool can identify whether the existing set of policy is compliant with _A_. As above, it is assumed
-the set of security bounds exist and denotes organisational guidelines for writing secure applications 
-(or similar). One way to accomplish this is use a SMT encoding 
-(e.g., [Zelkova](https://ieeexplore.ieee.org/document/8602994)) and then use an off-the-shelf SMT solver
-to arrive at a verdict. While widely used at Amazon (based on publications), it is still unclear whether
+Given a set of security invariants (bounds) _A_ 
+a tool can identify whether the existing policy set _P_ is compliant with _A_. It is assumed
+the set of security bounds exist and denotes organisational guidelines for writing secure applications. 
+One way to accomplish such compliance checks is via SMT encoding 
+(e.g., [Zelkova](https://ieeexplore.ieee.org/document/8602994)) and an off-the-shelf SMT solver.
+While widely used at Amazon (based on publications), it is still unclear whether
 this approach can scale for the large policy sets or complicated conditions. Further, it may not be 
-cross-platform, e.g., whether other cloud providers provide similar functionality it is unclear.
+cross-platform, e.g., whether other cloud providers have similar functionality it is unclear.
 
 #### Computing/Visualising Policy Dependencies
 
-A security policy set in a cloud environment typically include inter-policy dependencies. For instance, 
-a _permit_ policy can be augmented by one _forbid_ one. Furthermore, policies describing orthogonal sets
+A security policy set in a cloud environment typically includes inter-policy dependencies. For instance, 
+a _permit_ policy can be augmented by a _forbid_ one. Furthermore, policies describing orthogonal sets
 of permissions, can have resource-based dependencies (detailed example [here](https://www.amazon.science/publications/modeling-the-aws-authorization-engine)).
 Altering a security policy, thus, can have unintended consequences. A tool can, for instance list/visalise such dependencies.
 
 #### Qualification Of Policy Requests
 
-Techniques, such as counting SMT solvers can be used to [quantify requests allowed or forbidden by the policy](https://dl.acm.org/doi/10.1145/3510003.3510233).
-This information can be very useful when evaluating effects of the policy. Counting the number of allowed requests
-on their own might be sufficient, however, because in an open-world settings there will be a very high number 
-of equivalent requests that can obscure the overall picture. To aid this situation we can work towards
-a more precise approach in a closed-world setting. Rather than just computing the number of requests 
-we can consider breaking down requests into the equivalence classes (similar to [this](https://ieeexplore.ieee.org/document/10918556)).
-Another approach can consider reasoning about the allowed requests in terms of [relevant predicates](https://www.amazon.science/publications/stratified-abstraction-of-access-control-policies).
-In either case such qualification can help with (1) understanding what policy permits (or forbids) and (2)
-evaluate consequences of policy modification (e.g., policy diff if you will).
+Counting SMT solvers can be used to [quantify requests allowed or forbidden by a policy](https://dl.acm.org/doi/10.1145/3510003.3510233).
+Request count is useful in measuring effects of the policy, but it might be misleading because in an open-world settings there will be many 
+equivalent requests that can obscure the overall picture. 
+Rather than computing the number of requests we can consider breaking down requests into the equivalence classes (similar to [this](https://ieeexplore.ieee.org/document/10918556))
+or consider reasoning about the allowed requests in terms of [relevant predicates](https://www.amazon.science/publications/stratified-abstraction-of-access-control-policies).
+In either case such qualification can help with (1) understanding policy effects and (2)
+evaluating consequences of policy modification.
 
 #### Tightening Security Bounds
 
@@ -75,8 +70,8 @@ There has been some work in this area relating to:
 
 #### Security Posture Analysis
 
-In a typical scenario a cloud system enables security through several (often orthogonal) mechanism.
-For examples AWS provides both Cedar and IAM that serve different purposes. One idea is to look at
+In a typical scenario a cloud system enables security through several (often orthogonal) mechanisms.
+For example, AWS provides both Cedar and IAM that serve different purposes. One idea is to look at
 the security posture of a system as a whole by translating different security specification in a unified
 intermediate representation (we can use Cedar for that).
  
