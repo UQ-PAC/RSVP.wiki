@@ -58,18 +58,6 @@ _The tool is not openly available._
 
 _[Video](https://www.youtube.com/watch?v=yAQsJAI3NNk)_
 
-#### [Projective Model Counting for IP Addresses in Access Control Policies](https://ieeexplore.ieee.org/document/10918556), FMCAD 2024
-
-**Authors**: Loris D'Antoni et al.
-
-This work builds on top of [Block Public Access (BPA)](https://dl.acm.org/doi/10.1145/3368089.3409728) that reasons
-that grants access to small number of (domain-specific) trusted entities. When reasoning about IP
-addresses, this becomes difficult as a company may have a large collection of IP addresses, which in turn
-can make a trusted policy look like a public (untrusted) one. To solve this issue this paper develops
-an efficient SMT encoding for IP addresses that computes
-equivalence classes of IP addresses and the sizes of each class. This eliminates the
-need for expensive model counting.
-
 ***
 
 #### [Stratified abstraction of access control policies](https://www.amazon.science/publications/stratified-abstraction-of-access-control-policies)*, CAV 2020
@@ -94,6 +82,19 @@ _For the purposes of simplicity and explainability, the explanation can be made 
 ***
 ***
 
+#### [Projective Model Counting for IP Addresses in Access Control Policies](https://ieeexplore.ieee.org/document/10918556), FMCAD 2024
+
+**Authors**: Loris D'Antoni et al.
+
+This work builds on top of [Block Public Access (BPA)](https://dl.acm.org/doi/10.1145/3368089.3409728) that reasons
+that grants access to small number of (domain-specific) trusted entities. When reasoning about IP
+addresses, this becomes difficult as a company may have a large collection of IP addresses, which in turn
+can make a trusted policy look like a public (untrusted) one. To solve this issue this paper develops
+an efficient SMT encoding for IP addresses that computes
+equivalence classes of IP addresses and the sizes of each class. This eliminates the
+need for expensive model counting.
+
+
 #### [Quantitative Policy Repair for Access Control on the Cloud](https://dl.acm.org/doi/10.1145/3597926.3598078), ISSTA 2023
 
 **Authors**:  William Eiers, Ganesh Sankaran, Tevfik Bultan
@@ -110,7 +111,7 @@ is rejected if must-allow requests are not permitted or permissiveness bound is 
 can be done in different ways, but one that has been outlined is using must-allow requests as examples from  which 
 a more restrictive regular expressions are generated._
 
- ***
+***
 
 #### [Ambit: Verification of Azure RBAC](https://dl.acm.org/doi/10.1145/3605763.3625242), CCSW 2023
 
@@ -185,7 +186,6 @@ Due to SAT-based encoding (that does not include integer, string and other theor
 approach is aimed to be lightweight but imprecise._
 
 ***
-￼
 
 #### [Detecting Anomalous Misconfigurations in AWS Identity and Access Management Policies](https://dl.acm.org/doi/10.1145/3560810.3564264), CCSW 2022
 
