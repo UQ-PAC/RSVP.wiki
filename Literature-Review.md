@@ -265,11 +265,23 @@ the access control policy should accept or deny each access request. Another int
 consistency constraints, where a policy set should always give consistent results for the same inputs,
 as there could potentially be inconsistencies caused by attributes inheritance._
 
+*** 
+
+[LEOPARD: Accelerating Cloud-based Access Control Policy Verification Using Logical Encoding Optimization](https://ieeexplore.ieee.org/document/11215174), IWQoS 2025
+
+**Authors:**: Xing Fang, Feiyan Ding†, Mingyuan Song, Yuntao Zhao, Lizhao You, Qiao Xiang, Linghe Kong, Jiwu Shu, Xue Liu
+
+_This paper proposes an optimisation technique that improves performance of SMT-based encoding and verification of 
+access control (ACL) policies (e.g., Zelkova). A typical encoding of an ACL policy is given by the formula _A ∧ ¬F ∧ D_,
+where _A_ is encoding for the allow policies, _F_ is the encoding of the forbid statements and _D_ is the default constraint
+(e.g., length limits). The authors identified that in many cases such formulae contain redundancies leading to performance
+degradation. To improve this, they developed two techniques to prune redundant constraints accelerating the solving process._
++ _**Structure-based pruning**_: analyse dependencies between variables and eliminate formulae that do not involve variables relevant for the verified property
++ _**Semantics-based pruning**_: leveraging semantics of access-control policies to eliminate properties that cannot satisfy the formula
+
 ### To Review
 
 [Analyzing XACML Policies Using Answer Set Programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
-
-[LEOPARD: Accelerating Cloud-based Access Control Policy Verification Using Logical Encoding Optimization](https://ieeexplore.ieee.org/document/11215174), IWQoS 2025
 
 [CloudSec: An Extensible Automated Reasoning Framework for Cloud Security Policies](https://link.springer.com/chapter/10.1007/978-3-031-56950-0_23), ACR 2024
 
