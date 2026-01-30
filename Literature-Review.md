@@ -311,6 +311,6 @@ this kind of analysis to users not familiar with SMT.
 
 #### [A Knowledge Graph-Based Consistency Detection Method for Network Security Policies](https://doi.org/10.3390/app14188415), Appl. Sci. 2024
 
-#### [Automated Analysis and Debugging of Network Connectivity Policies](Automated Analysis and Debugging of Network Connectivity Policies), Microsoft 2014
+#### [Automated Analysis and Debugging of Network Connectivity Policies (SecGURU)](https://www.microsoft.com/en-us/research/publication/automated-analysis-and-debugging-of-network-connectivity-policies/), Microsoft 2014
 
-#### [A general approach to network configuration analysis](https://dl.acm.org/doi/10.5555/2789770.2789803), NSDI 2015 
+#### [A General Approach to Network Configuration Analysis](https://dl.acm.org/doi/10.5555/2789770.2789803), NSDI 2015 
