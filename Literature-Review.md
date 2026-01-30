@@ -299,12 +299,18 @@ actions.
 
 #### [CloudSec: An Extensible Automated Reasoning Framework for Cloud Security Policies](https://link.springer.com/chapter/10.1007/978-3-031-56950-0_23), ACR 2024
 
+This tool paper describes [cloudsec](https://github.com/applyfmsec/cloudsec), a Python-based API
+for formally analyzing security policies in cloud and API systems. Uses SMT-based encoding and
+for the moment supports Z3 and CVC3 as back-ends. This system bares many similarities with Zelkova,
+with an attempt to make it more general and open-source. The key goal of the approach is to make
+this kind of analysis to users not familiar with SMT.
 
 ### To Review
 
 #### [Analyzing XACML Policies Using Answer Set Programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
 
-
-
 #### [A Knowledge Graph-Based Consistency Detection Method for Network Security Policies](https://doi.org/10.3390/app14188415), Appl. Sci. 2024
 
+#### [Automated Analysis and Debugging of Network Connectivity Policies](Automated Analysis and Debugging of Network Connectivity Policies), Microsoft 2014
+
+#### [A general approach to network configuration analysis](https://dl.acm.org/doi/10.5555/2789770.2789803), NSDI 2015 
