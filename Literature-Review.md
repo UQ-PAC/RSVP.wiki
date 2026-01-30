@@ -305,12 +305,26 @@ for the moment supports Z3 and CVC3 as back-ends. This system bares many similar
 with an attempt to make it more general and open-source. The key goal of the approach is to make
 this kind of analysis to users not familiar with SMT.
 
+***
+
+#### [Automated Analysis and Debugging of Network Connectivity Policies (SecGURU)](https://www.microsoft.com/en-us/research/publication/automated-analysis-and-debugging-of-network-connectivity-policies/), Microsoft 2014
+
+**Authors**: Karthick Jayaraman, Nikolaj Bjørner, Geoff Outhred and Charlie Kaufman
+
+This paper describes SecGuru, a tool for automatic verification of Azure networking policies using SMT bitvector theory (Z3).
+At heart, this approach is similar to Zelkova in that it takes a particular policy language (Edge ACL), converts it
+encodes it in SMT, and then uses an off-the-shelf SMT solver to arrive at a verdict. Similar to Zelkova, the verification
+of concrete policies is done with respect to a reference policy (called contract) that specifies system invariants that should also hold.
+In general, SecGuru is somewhat simpler than Zelkova, because Edge ACL mostly reasons about networking concepts (IP ranges, ports etc.)
+and uses only bit-vector theory that is convenient to reason about IP addresses.
+SecGuru is closed source and not publicly available.
+
 ### To Review
 
 #### [Analyzing XACML Policies Using Answer Set Programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
 
 #### [A Knowledge Graph-Based Consistency Detection Method for Network Security Policies](https://doi.org/10.3390/app14188415), Appl. Sci. 2024
 
-#### [Automated Analysis and Debugging of Network Connectivity Policies (SecGURU)](https://www.microsoft.com/en-us/research/publication/automated-analysis-and-debugging-of-network-connectivity-policies/), Microsoft 2014
+
 
 #### [A General Approach to Network Configuration Analysis](https://dl.acm.org/doi/10.5555/2789770.2789803), NSDI 2015 
