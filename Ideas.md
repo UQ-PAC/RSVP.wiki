@@ -23,7 +23,7 @@
 
 ### Ideas for Cloud Security Tooling
 
-#### Policy Set Consistency Checks
+#### 1. Policy Set Consistency Checks
 
 Given a set of security policies _P_ we can identify and flag conflicts and redundancies within _P_.
 For instance, a policy subsuming other policy can be removed. Notably, policy redundancy can be intentional.
@@ -40,7 +40,7 @@ I have come across this point in the literature, where such inconsistencies may 
 inheritance relationships between attributes. May need to have a closer look at 
 [this](https://ieeexplore.ieee.org/document/9824517) paper.
 
-#### Security Boundaries Compliance
+#### 2. Security Boundaries Compliance
 
 Given a set of security invariants (bounds) _A_ 
 a tool can identify whether the existing policy set _P_ is compliant with _A_. It is assumed
@@ -58,14 +58,14 @@ properties that go beyond reachability queries. Some of these ideas has been exp
 [here](https://www.amazon.science/publications/reachability-analysis-for-aws-based-networks) and 
 [here](https://dl.acm.org/doi/10.1145/3589334.3645436).
 
-#### Computing/Visualising Policy Dependencies
+#### 3. Computing & Visualising Policy Dependencies
 
 A security policy set in a cloud environment typically includes inter-policy dependencies. For instance, permissiveness of an allow
 _permit_ policy can be reduce using a _forbid_ policy. Furthermore, policies describing orthogonal sets
 of permissions, can have resource-based dependencies (detailed example [here](https://www.amazon.science/publications/modeling-the-aws-authorization-engine)).
 Altering a security policy, thus, can have unintended consequences. A tool can, for instance list/visalise such dependencies.
 
-#### Qualification Of Policy Requests
+#### 4. Qualification Of Policy Requests
 
 Counting SMT solvers can be used to [quantify requests allowed or forbidden by a policy](https://dl.acm.org/doi/10.1145/3510003.3510233).
 Request count is useful in measuring effects of the policy, but it might be misleading because in an open-world settings there will be many 
@@ -75,7 +75,7 @@ or consider reasoning about the allowed requests in terms of [relevant predicate
 In either case such qualification can help with (1) understanding policy effects and (2)
 evaluating consequences of policy modification.
 
-#### Tightening Security Bounds
+#### 5. Tightening Security Bounds
 
 It is fairly typical for cloud security policies to be overly permissive. One approach to tighten security bounds
 is to take into account a set of positive and negative requests, and update policy such that it accepts all positive 
@@ -85,10 +85,18 @@ There has been some work in this area relating to:
 + [Reducing permissiveness of policies with minimal changes to their syntactic structures (problem of policy updates is shifted to predicate updates)](https://dl.acm.org/doi/10.1145/3689738) 
 + [Reducing permissiveness of policies based on quantification](https://dl.acm.org/doi/10.1145/3597926.3598078) 
 
-#### Security Posture Analysis
+#### 6. Security Posture Analysis
 
 In a typical scenario a cloud system enables security through several (often orthogonal) mechanisms.
 For example, AWS provides both Cedar and IAM that serve different purposes. One idea is to look at
 the security posture of a system as a whole by translating different security specification in a unified
 intermediate representation (we can use Cedar for that).
  
+#### 7. Policy Query Language
+
+While this functionality may be replicated by Cloud providers (in one form or another), 
+from the point of view of policy understanding, it might be useful to issue specific queries 
+to understand principal permissions in a given context. E.g., who has access to a particular file, 
+what actions can be performed on a particular resource and so forth. On a similar note, we can 
+reason about the level of protection of similar components, e.g., which policies restrict access
+to a given resource, are all resources protected etc.

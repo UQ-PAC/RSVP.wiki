@@ -295,11 +295,16 @@ This comparison is enabled by tagging edges, e.g., an edge is tagged in one meta
 there is a match in another. Non-tagged (post comparison) represent erroneous or non-compliant 
 actions.
 
+***
+
+#### [CloudSec: An Extensible Automated Reasoning Framework for Cloud Security Policies](https://link.springer.com/chapter/10.1007/978-3-031-56950-0_23), ACR 2024
+
+
 ### To Review
 
 #### [Analyzing XACML Policies Using Answer Set Programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
 
-#### [CloudSec: An Extensible Automated Reasoning Framework for Cloud Security Policies](https://link.springer.com/chapter/10.1007/978-3-031-56950-0_23), ACR 2024
+
 
 #### [A Knowledge Graph-Based Consistency Detection Method for Network Security Policies](https://doi.org/10.3390/app14188415), Appl. Sci. 2024
 
