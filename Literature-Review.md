@@ -249,6 +249,22 @@ specific ip-ranges, ports and so on. The paper does not provide the details of t
 but overall provides enough information so teh details can be worked out. 
 Equivalent analyses have been developed using Datalog, MonoSAT and Vampire._
 
+*** 
+
+[Implement Security Analysis of Access Control Policy Based on Constraint by SMT](https://ieeexplore.ieee.org/document/9824517), ICET 2022
+
+**Authors:**: Aodi Liu, Xuehui Du, Na Wang, Xiaochang Wang, Xiangyu Wu and Jiashun Zhou
+
+_This paper tackles the question of verification of ABAC-based security policies using an SMT solver. 
+I suppose, to some extent this paper is similar to Zelkova, but attempts to consider a more general case,
+whereas Zelkova mostly focuses on SMT encoding and checking of AWS IAM policy language. In addition, this
+paper discusses security constraints (basically security boundaries) that can be checked. The authors consider 
+that some of these constraints could be user-defined whereas others may not. For instance, a "completeness" 
+constraint can check whether an access control policy exists for all resource permissions and ensures that 
+the access control policy should accept or deny each access request. Another interesting aspect is policy 
+consistency constraints, where a policy set should always give consistent results for the same inputs,
+as there could potentially be inconsistencies caused by attributes inheritance._
+
 ### To Review
 
 [Analyzing XACML Policies Using Answer Set Programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
@@ -256,8 +272,6 @@ Equivalent analyses have been developed using Datalog, MonoSAT and Vampire._
 [LEOPARD: Accelerating Cloud-based Access Control Policy Verification Using Logical Encoding Optimization](https://ieeexplore.ieee.org/document/11215174), IWQoS 2025
 
 [CloudSec: An Extensible Automated Reasoning Framework for Cloud Security Policies](https://link.springer.com/chapter/10.1007/978-3-031-56950-0_23), ACR 2024
-
-[Implement Security Analysis of Access Control Policy Based on Constraint by SMT](https://ieeexplore.ieee.org/document/9824517), ICET 2022
 
 [Verification of Cloud Security Policies](Verification of Cloud Security Policies), HPSR 2021
 

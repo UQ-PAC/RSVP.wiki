@@ -30,6 +30,16 @@ For instance, a policy subsuming other policy can be removed. Notably, policy re
 Since such intent cannot be identified automatically, the tool should allow
 for annotations (perhaps even formal) to indicate such decisions and exclude exceptions from future analysis.
 
+Further to this point, we can establish general "well-formedness" criteria for a set of policies 
+(especially for ABAC model). For instance, one of such criteria can be that all resources should 
+be covered by policies. Yet another question is policy consistency in that, two logically equivalent
+queries should produce equivalent result. E.g., if a request is allowed, then the negation of the request
+should be denied (or something along these lines). I have not come across a convincing example of
+this kind of inconsistency (and I do not know whether that could apply to Cedar policies), but 
+I have come across this point in the literature, where such inconsistencies may arise due to 
+inheritance relationships between attributes. May need to have a closer look at 
+[this](https://ieeexplore.ieee.org/document/9824517) paper.
+
 #### Security Boundaries Compliance
 
 Given a set of security invariants (bounds) _A_ 
