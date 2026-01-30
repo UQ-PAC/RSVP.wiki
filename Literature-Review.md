@@ -279,13 +279,27 @@ degradation. To improve this, they developed two techniques to prune redundant c
 + _**Structure-based pruning**_: analyse dependencies between variables and eliminate formulae that do not involve variables relevant for the verified property
 + _**Semantics-based pruning**_: leveraging semantics of access-control policies to eliminate properties that cannot satisfy the formula
 
+***
+
+#### [Verification of Cloud Security Policies](https://ieeexplore.ieee.org/document/9481870), HPSR 2021
+
+**Authors**: Loı̈c Miller, Pascal Mérindol, Antoine Gallais and Cristel Pelsser
+
+This is a short paper describing verification of policies (actual policy is verified against 
+a specification policy) using graph-representation. Each access control policy (Rego is used 
+at the implementation level) is translated as a conditional meta-graph, where nodes represent
+sets of principals or actions, and edges are annotated with conditions that need to evaluate to
+true to be able to follow a transition. One (actual) policy is verified against a reference 
+(specification) policy as long as the metagraphs generated from both policy sets match.
+This comparison is enabled by tagging edges, e.g., an edge is tagged in one metagraph as long as 
+there is a match in another. Non-tagged (post comparison) represent erroneous or non-compliant 
+actions.
+
 ### To Review
 
 #### [Analyzing XACML Policies Using Answer Set Programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
 
 #### [CloudSec: An Extensible Automated Reasoning Framework for Cloud Security Policies](https://link.springer.com/chapter/10.1007/978-3-031-56950-0_23), ACR 2024
-
-#### [Verification of Cloud Security Policies](Verification of Cloud Security Policies), HPSR 2021
 
 #### [A Knowledge Graph-Based Consistency Detection Method for Network Security Policies](https://doi.org/10.3390/app14188415), Appl. Sci. 2024
 
