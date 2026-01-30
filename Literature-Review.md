@@ -261,3 +261,5 @@ Equivalent analyses have been developed using Datalog, MonoSAT and Vampire._
 
 [Implement Security Analysis of Access Control Policy Based on Constraint by SMT](https://ieeexplore.ieee.org/document/9824517), ICET 2022
 
+[Verification of Cloud Security Policies](Verification of Cloud Security Policies), HPSR 2021
+
