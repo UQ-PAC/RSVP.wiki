@@ -236,8 +236,7 @@ and Apache Jena (even though not much concrete details are provided).
 
 ***
 
-
-#### [Reachability analysis for AWS-based networks](https://www.amazon.science/publications/reachability-analysis-for-aws-based-networks), CAV 2019
+#### [Reachability Analysis for AWS-based Networks](https://www.amazon.science/publications/reachability-analysis-for-aws-based-networks), CAV 2019
 
 **Authors**: John Backes et al.
 
@@ -252,14 +251,15 @@ Equivalent analyses have been developed using Datalog, MonoSAT and Vampire._
 
 ### To Review
 
-[Analyzing XACML policies using answer set programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
+[Analyzing XACML Policies Using Answer Set Programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
 
-[LEOPARD: Accelerating Cloud-based Access Control Policy Verification Using Logical Encoding Optimization
-](https://ieeexplore.ieee.org/document/11215174), IWQoS 2025
+[LEOPARD: Accelerating Cloud-based Access Control Policy Verification Using Logical Encoding Optimization](https://ieeexplore.ieee.org/document/11215174), IWQoS 2025
 
 [CloudSec: An Extensible Automated Reasoning Framework for Cloud Security Policies](https://link.springer.com/chapter/10.1007/978-3-031-56950-0_23), ACR 2024
 
 [Implement Security Analysis of Access Control Policy Based on Constraint by SMT](https://ieeexplore.ieee.org/document/9824517), ICET 2022
 
 [Verification of Cloud Security Policies](Verification of Cloud Security Policies), HPSR 2021
+
+[A Knowledge Graph-Based Consistency Detection Method for Network Security Policies](https://doi.org/10.3390/app14188415), Appl. Sci. 2024
 
