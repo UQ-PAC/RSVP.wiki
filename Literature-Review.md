@@ -251,7 +251,7 @@ Equivalent analyses have been developed using Datalog, MonoSAT and Vampire._
 
 *** 
 
-[Implement Security Analysis of Access Control Policy Based on Constraint by SMT](https://ieeexplore.ieee.org/document/9824517), ICET 2022
+#### [Implement Security Analysis of Access Control Policy Based on Constraint by SMT](https://ieeexplore.ieee.org/document/9824517), ICET 2022
 
 **Authors:**: Aodi Liu, Xuehui Du, Na Wang, Xiaochang Wang, Xiangyu Wu and Jiashun Zhou
 
@@ -267,7 +267,7 @@ as there could potentially be inconsistencies caused by attributes inheritance._
 
 *** 
 
-[LEOPARD: Accelerating Cloud-based Access Control Policy Verification Using Logical Encoding Optimization](https://ieeexplore.ieee.org/document/11215174), IWQoS 2025
+#### [LEOPARD: Accelerating Cloud-based Access Control Policy Verification Using Logical Encoding Optimization](https://ieeexplore.ieee.org/document/11215174), IWQoS 2025
 
 **Authors:**: Xing Fang, Feiyan Ding†, Mingyuan Song, Yuntao Zhao, Lizhao You, Qiao Xiang, Linghe Kong, Jiwu Shu, Xue Liu
 
@@ -281,11 +281,11 @@ degradation. To improve this, they developed two techniques to prune redundant c
 
 ### To Review
 
-[Analyzing XACML Policies Using Answer Set Programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
+#### [Analyzing XACML Policies Using Answer Set Programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
 
-[CloudSec: An Extensible Automated Reasoning Framework for Cloud Security Policies](https://link.springer.com/chapter/10.1007/978-3-031-56950-0_23), ACR 2024
+#### [CloudSec: An Extensible Automated Reasoning Framework for Cloud Security Policies](https://link.springer.com/chapter/10.1007/978-3-031-56950-0_23), ACR 2024
 
-[Verification of Cloud Security Policies](Verification of Cloud Security Policies), HPSR 2021
+#### [Verification of Cloud Security Policies](Verification of Cloud Security Policies), HPSR 2021
 
-[A Knowledge Graph-Based Consistency Detection Method for Network Security Policies](https://doi.org/10.3390/app14188415), Appl. Sci. 2024
+#### [A Knowledge Graph-Based Consistency Detection Method for Network Security Policies](https://doi.org/10.3390/app14188415), Appl. Sci. 2024
 
