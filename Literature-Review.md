@@ -173,7 +173,7 @@ efficient policies._
 
 ***
 
-#### [Automated verification of access control policies using a SAT solver](https://link.springer.com/article/10.1007/s10009-008-0087-9), Int J Softw Tools Technol Transfer 10, 503–520 (2008)
+#### [Automated verification of access control policies using a SAT solver](https://link.springer.com/article/10.1007/s10009-008-0087-9), Int J Softw Tools Technol Transfer, 2008
 
 **Authors**: Graham Hughes, Tevfik Bultan
 
