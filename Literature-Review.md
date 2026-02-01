@@ -325,6 +325,6 @@ SecGuru is closed source and not publicly available.
 
 #### [A Knowledge Graph-Based Consistency Detection Method for Network Security Policies](https://doi.org/10.3390/app14188415), Appl. Sci. 2024
 
-
+#### [Model Checking Access Control Policies: A Case Study using Google Cloud IAM](https://arxiv.org/abs/2303.16688), xArchiv 2023
 
 #### [A General Approach to Network Configuration Analysis](https://dl.acm.org/doi/10.5555/2789770.2789803), NSDI 2015 
