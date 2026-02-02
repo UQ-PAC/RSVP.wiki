@@ -2,14 +2,14 @@
 
 ### Pre-analysis Assumptions
 
-+ **Closed-world analysis**,  an analysis where the entity set is known and finite.
++ **Closed-world analysis** An analysis where the entity set is known and finite.
   This should make analysis more practical and scalable. A drawback of the approach is that the analysis
   result becomes invalid with the introduction of new principals or resources.
-+ **Established security boundaries**: for a system under analysis the set of security-related invariants 
++ **Established security boundaries**. For a system under analysis the set of security-related invariants 
   (that should hold during execution regardless of configurations) are known and available.
-+ **Available monitoring results**: RSVP does not tackle the question of monitoring. 
-  Instead, it is assumed that system events (tagged positive or negative) are available as input. 
-+ **Policy set available**: it is assumed that the initial set of policies is available for analysis.
++ **Available monitoring results**. RSVP does not tackle the question of monitoring. 
+  Instead, it is assumed that system events (potentially tagged positive or negative) are available as input. 
++ **Policy set available**. It is assumed that the initial set of policies is available for analysis.
   This is a soft assumption, however, in the absence of policies it can be assumed that the system either
   forbids any behaviours or allows everything. Policies can be synthesised from observed behaviours.
 
@@ -27,18 +27,16 @@
 
 Given a set of security policies _P_ we can identify and flag conflicts and redundancies within _P_.
 For instance, a policy subsuming other policy can be removed. Since redundancy can be intentional
-the tool should allow
-for annotations (perhaps even formal) to indicate such decisions and exclude exceptions from future analysis.
+the tool should allow annotating decisions and exclude exceptions from future analysis.
 
-We can also establish general "well-formedness" criteria for a set of policies 
-(especially for ABAC model). For instance: _all resources should 
-be covered by policies_. Yet another question is consistency. Two logically equivalent
-queries should produce equivalent result. E.g., if a request is allowed, then the negation of the request
-should be denied (or something along these lines). I have not come across a convincing example of
+We can also establish general _well-formedness_ criteria for a set of policies. 
+For instance: _all resources should be covered by policies_. 
+Yet another question is consistency: two logically equivalent queries (as well as logical derivations) 
+should produce equivalent result. E.g., if a request is allowed, then the negation of the request
+should be denied. I have not come across a convincing example of
 this kind of inconsistency (and I do not know whether that could apply to Cedar policies), but 
-I have come across this point in the literature, where such inconsistencies may arise due to 
-inheritance relationships between attributes. May need to have a closer look at 
-[this](https://ieeexplore.ieee.org/document/9824517) paper.
+[this paper](https://ieeexplore.ieee.org/document/9824517) indicates that such inconsistencies 
+could potentially arise due to inheritance relationships between attributes. 
 
 #### 2. Security Boundaries Compliance
 
