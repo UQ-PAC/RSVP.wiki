@@ -29,7 +29,9 @@ A single, all-compassing solution may not be possible, but it would be nice to c
 
 - Federation.
 
-=====
+***
+
+## For Reference
 
 From notes:
 - Federated identity management.
