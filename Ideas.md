@@ -26,13 +26,13 @@
 #### 1. Policy Set Consistency Checks
 
 Given a set of security policies _P_ we can identify and flag conflicts and redundancies within _P_.
-For instance, a policy subsuming other policy can be removed. Notably, policy redundancy can be intentional.
-Since such intent cannot be identified automatically, the tool should allow
+For instance, a policy subsuming other policy can be removed. Since redundancy can be intentional
+the tool should allow
 for annotations (perhaps even formal) to indicate such decisions and exclude exceptions from future analysis.
 
-Further to this point, we can establish general "well-formedness" criteria for a set of policies 
-(especially for ABAC model). For instance, one of such criteria can be that all resources should 
-be covered by policies. Yet another question is policy consistency in that, two logically equivalent
+We can also establish general "well-formedness" criteria for a set of policies 
+(especially for ABAC model). For instance: _all resources should 
+be covered by policies_. Yet another question is consistency. Two logically equivalent
 queries should produce equivalent result. E.g., if a request is allowed, then the negation of the request
 should be denied (or something along these lines). I have not come across a convincing example of
 this kind of inconsistency (and I do not know whether that could apply to Cedar policies), but 
