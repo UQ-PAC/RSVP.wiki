@@ -58,16 +58,15 @@ properties that go beyond reachability queries. Some of these ideas has been exp
 
 #### 3. Computing & Visualising Policy Dependencies
 
-A security policy set in a cloud environment typically includes inter-policy dependencies. For instance, permissiveness of an allow
-_permit_ policy can be reduce using a _forbid_ policy. Furthermore, policies describing orthogonal sets
-of permissions, can have resource-based dependencies (detailed example [here](https://www.amazon.science/publications/modeling-the-aws-authorization-engine)).
-Altering a security policy, thus, can have unintended consequences. A tool can, for instance list/visalise such dependencies.
+A security policy set in a cloud environment typically includes inter-policy dependencies. For instance, permissiveness of a
+_permit_ policy can be reduced using a _forbid_ policy. Furthermore, policies describing orthogonal sets
+of permissions can have resource-based dependencies (detailed example [here](https://www.amazon.science/publications/modeling-the-aws-authorization-engine)). Altering a security policy, thus, can have unintended consequences. A tool can, for instance list/visualise such dependencies and effects on policy changes.
 
 #### 4. Qualification Of Policy Requests
 
 Counting SMT solvers can be used to [quantify requests allowed or forbidden by a policy](https://dl.acm.org/doi/10.1145/3510003.3510233).
-Request count is useful in measuring effects of the policy, but it might be misleading because in an open-world settings there will be many 
-equivalent requests that can obscure the overall picture. 
+Request count is useful in measuring effects of the policy, but it might be misleading because there could be many 
+equivalent requests that obscure the overall picture. 
 Rather than computing the number of requests we can consider breaking down requests into the equivalence classes (similar to [this](https://ieeexplore.ieee.org/document/10918556))
 or consider reasoning about the allowed requests in terms of [relevant predicates](https://www.amazon.science/publications/stratified-abstraction-of-access-control-policies).
 In either case such qualification can help with (1) understanding policy effects and (2)
@@ -79,7 +78,7 @@ It is fairly typical for cloud security policies to be overly permissive. One ap
 is to take into account a set of positive and negative requests, and update policy such that it accepts all positive 
 examples and rejects all negative. This work can be extended by synthesising security policy from scratch based on
 the examples (if the set of initial policies is missing).
-There has been some work in this area relating to:
+There has been work in this area relating to:
 + [Reducing permissiveness of policies with minimal changes to their syntactic structures (problem of policy updates is shifted to predicate updates)](https://dl.acm.org/doi/10.1145/3689738) 
 + [Reducing permissiveness of policies based on quantification](https://dl.acm.org/doi/10.1145/3597926.3598078) 
 
