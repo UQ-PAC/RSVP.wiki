@@ -16,8 +16,9 @@ A single, all-compassing solution may not be possible, but it would be nice to c
     - Policies are defined centrally.
 
 - Authorization management.
+    - Central and local.
 
-- Federation: both of centrals and of locals?
+- Federation: both centrals and locals?
 
 ## Components
 
@@ -26,8 +27,6 @@ A single, all-compassing solution may not be possible, but it would be nice to c
 - Local.
 
 - Remote.
-
-- Federation.
 
 ***
 
