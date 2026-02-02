@@ -1,4 +1,4 @@
-## Sketch Case Study
+## Requirements
 
 I have collected here all the relevant requirements for our solution, based on the proposed case studies.
 A single, all-compassing solution may not be possible, but it would be nice to cover most of the requirements.
@@ -19,7 +19,7 @@ A single, all-compassing solution may not be possible, but it would be nice to c
 
 - Federation: both of centrals and of locals?
 
-### Sketch Definitions
+## Components
 
 - Central.
 
