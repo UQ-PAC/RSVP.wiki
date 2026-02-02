@@ -328,3 +328,11 @@ SecGuru is closed source and not publicly available.
 #### [Model Checking Access Control Policies: A Case Study using Google Cloud IAM](https://arxiv.org/abs/2303.16688), xArchiv 2023
 
 #### [A General Approach to Network Configuration Analysis](https://dl.acm.org/doi/10.5555/2789770.2789803), NSDI 2015 
+
+#### [Toward Agentic IAM: A Probabilistic Authorization Framework for Least Privilege AI Workflows](https://dl.acm.org/doi/10.1145/3773276.3776564), BDCAT 2025
+
+(This may be beyond the scope of the initial prototype.)
+
+#### [AcVerifier: Cross-Domain Access Control Verification via Hybrid Static and Dynamic Analysis](https://ieeexplore.ieee.org/document/10885133/), ISPA 2024
+
+(This may be beyond the scope of the initial prototype.)
