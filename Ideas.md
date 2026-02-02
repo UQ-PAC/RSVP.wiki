@@ -40,18 +40,18 @@ could potentially arise due to inheritance relationships between attributes.
 
 #### 2. Security Boundaries Compliance
 
-Given a set of security invariants (bounds) _A_ 
-a tool can identify whether the existing policy set _P_ is compliant with _A_. It is assumed
-the set of security bounds exist and denotes organisational guidelines for writing secure applications. 
-One way to accomplish such compliance checks is via SMT encoding 
-(e.g., [Zelkova](https://ieeexplore.ieee.org/document/8602994)) and an off-the-shelf SMT solver.
+Given a set of security bounds (invariants) _A_ 
+a tool can identify whether the existing policy set _P_ is compliant with _A_. 
+One way to accomplish such compliance checks is via an SMT encoding 
+akin to [Zelkova](https://ieeexplore.ieee.org/document/8602994) and an off-the-shelf SMT solver.
 While widely used at Amazon (based on publications), it is still unclear whether
-this approach can scale for the large policy sets or complicated conditions. Further, it may not be 
+this approach scales for the large policy sets or complex conditions. Further, it may not be 
 cross-platform, e.g., whether other cloud providers have similar functionality it is unclear.
-Another approach to this problem is reachability-style analysis, where the system is represented 
-as an annotated graph or as a collection of relations that can be queried. The latter approach
-is especially useful when reasoning about networking properties (e.g., is database reachable, 
-can an attacker connect to a private subnet) but it can be extended to reason about more complex 
+
+Another approach is a reachability-style analysis, where the system is represented 
+as an annotated graph or a collection of relations that can be queried. This
+is useful when reasoning about networking properties (e.g., is database reachable, 
+can an attacker connect to a private subnet) and it can be extended to reason about more complex 
 properties that go beyond reachability queries. Some of these ideas has been explored 
 [here](https://www.amazon.science/publications/reachability-analysis-for-aws-based-networks) and 
 [here](https://dl.acm.org/doi/10.1145/3589334.3645436).
