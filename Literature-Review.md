@@ -299,11 +299,11 @@ actions.
 
 #### [CloudSec: An Extensible Automated Reasoning Framework for Cloud Security Policies](https://link.springer.com/chapter/10.1007/978-3-031-56950-0_23), ACR 2024
 
-This tool paper describes [cloudsec](https://github.com/applyfmsec/cloudsec), a Python-based API
+_This tool paper describes [cloudsec](https://github.com/applyfmsec/cloudsec), a Python-based API
 for formally analyzing security policies in cloud and API systems. Uses SMT-based encoding and
 for the moment supports Z3 and CVC3 as back-ends. This system bares many similarities with Zelkova,
 with an attempt to make it more general and open-source. The key goal of the approach is to make
-this kind of analysis to users not familiar with SMT.
+this kind of analysis to users not familiar with SMT._
 
 ***
 
@@ -311,13 +311,27 @@ this kind of analysis to users not familiar with SMT.
 
 **Authors**: Karthick Jayaraman, Nikolaj Bjørner, Geoff Outhred and Charlie Kaufman
 
-This paper describes SecGuru, a tool for automatic verification of Azure networking policies using SMT bitvector theory (Z3).
+_This paper describes SecGuru, a tool for automatic verification of Azure networking policies using SMT bitvector theory (Z3).
 At heart, this approach is similar to Zelkova in that it takes a particular policy language (Edge ACL), converts it
 encodes it in SMT, and then uses an off-the-shelf SMT solver to arrive at a verdict. Similar to Zelkova, the verification
 of concrete policies is done with respect to a reference policy (called contract) that specifies system invariants that should also hold.
 In general, SecGuru is somewhat simpler than Zelkova, because Edge ACL mostly reasons about networking concepts (IP ranges, ports etc.)
 and uses only bit-vector theory that is convenient to reason about IP addresses.
-SecGuru is closed source and not publicly available.
+SecGuru is closed source and not publicly available._
+
+***
+
+#### [Verification and change-impact analysis of access-control policies](https://ieeexplore.ieee.org/document/1553562), ICSE 2005
+
+**Authors**: K. Fisler; S. Krishnamurthi; L.A. Meyerovich; M.C. Tschantz
+
+_Fairly dated work describing a system called Margrave designed for verification of role-based access-control written
+in the XACML policy language. Margrave encodes the underlying policies (as well as the requirements the policies)
+need to be checked against using multi-terminal binary decision diagrams (MTBDD), a form of BDD that
+map bit vectors over a set of variables to a finite set of results. This approach focuses on two main outcomes:
+(1) checking whether a policy satisfies a given property and (2) change-impact analysis. The former, has the ability
+to produce counter-examples (as requests) that led to the discovered violation. The latter has the ability
+to compare two security policies and summarise differences between the two (e.g., additional permissions granted)._
 
 ### To Review
 
