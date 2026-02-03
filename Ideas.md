@@ -62,14 +62,14 @@ A security policy set in a cloud environment typically includes inter-policy dep
 _permit_ policy can be reduced using a _forbid_ policy. Furthermore, policies describing orthogonal sets
 of permissions can have resource-based dependencies (detailed example [here](https://www.amazon.science/publications/modeling-the-aws-authorization-engine)). Altering a security policy, thus, can have unintended consequences. A tool can, for instance list/visualise such dependencies and effects on policy changes.
 
-#### 4. Qualification Of Policy Requests
+#### 4. Qualification Of Policy Requests / Change-Impact analysis
 
 Counting SMT solvers can be used to [quantify requests allowed or forbidden by a policy](https://dl.acm.org/doi/10.1145/3510003.3510233).
 Request count is useful in measuring effects of the policy, but it might be misleading because there could be many 
 equivalent requests that obscure the overall picture. 
 Rather than computing the number of requests we can consider breaking down requests into the equivalence classes (similar to [this](https://ieeexplore.ieee.org/document/10918556))
 or consider reasoning about the allowed requests in terms of [relevant predicates](https://www.amazon.science/publications/stratified-abstraction-of-access-control-policies).
-In either case such qualification can help with (1) understanding policy effects and (2)
+In either case such qualification can help with (1) understanding policy effects (change-impact analysis) and (2)
 evaluating consequences of policy modification.
 
 #### 5. Tightening Security Bounds
@@ -97,3 +97,4 @@ to understand principal permissions in a given context. E.g., who has access to 
 what actions can be performed on a particular resource and so forth. On a similar note, we can 
 reason about the level of protection of similar components, e.g., which policies restrict access
 to a given resource, are all resources protected etc.
+
