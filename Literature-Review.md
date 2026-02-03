@@ -21,7 +21,7 @@ boundaries._
 **Authors**: William Eiers, Ganesh Sankaran, Albert Li, Emily O'Mahony, Benjamin Prince, Tevfik Bultan
 
 _This approach proposes quantitative analysis of AWS IAM/Azure policies allowing to count the 
-number of requests a given policy permits. A policy is converted to a SMT encoding (resembling 
+number of requests a given policy permits. A policy is converted to an SMT encoding (resembling 
 boolean formulae), that allows comparing policies (e.g., via implication). Further, a model 
 counting SMT solver (ABC) is used to enumerate the number of requests a policy permits. 
 This also allows to quantify the relative permissiveness between policies, 
@@ -43,7 +43,7 @@ _[Tool Paper](https://dl.acm.org/doi/10.1145/3551349.3559530)_
 
 _This paper focuses on refinement of AWS IAM security policies based on observed (and assumed valid) 
 behaviours. That is, given a (potentially overly permissive) IAM policy P and a set of valid traces, 
-this approach synthesises policy P' that better abides to the principle of least privilege, while 
+this approach synthesises policy Q that better abides to the principle of least privilege, while 
 still fitting all observed behaviours._
 
 _In addition to policy synthesis this approach aims to preserve readability of the modified policies 
@@ -130,9 +130,9 @@ called Ambit (although I have not found this implementation, perhaps it is not p
 
 _This paper proposes approach for automatic verification of AWS IAM policies using 
 [event calculus](https://en.wikipedia.org/wiki/Event_calculus). This work focuses on ABAC and is an 
-extension on previous work that was applied to XACML. Overall, the policies are modeled using event 
+extension on previous work that was applied to XACML. Overall, the policies are modelled using event 
 calculus and verified with respect to conflicts (such as policies permitting and accepting same events). 
-The model also uses temporal constraints for modeling. While the approach focuses on event calculus, 
+The model also uses temporal constraints for modelling. While the approach focuses on event calculus, 
 it is perhaps not directly applicable to our work, but may be interesting for future work_
 
 ***
@@ -142,8 +142,8 @@ it is perhaps not directly applicable to our work, but may be interesting for fu
 **Authors**: Aleks Chakarov et al.
 
 _An experience paper that describes challenges and technical solutions in moving from a Java-based 
-authorization platform into an equivalent implementation using Dafny._
-  + Re-implementing a Java-based authorization language in Dafny that automates SMT solving
+authorisation platform into an equivalent implementation using Dafny._
+  + Re-implementing a Java-based authorisation language in Dafny that automates SMT solving
   + Developing a compiler from Dafny (verified) back to Java
   + Testing methodology of the above (using differential testing)
 
@@ -189,10 +189,10 @@ approach is aimed to be lightweight but imprecise._
 
 **Authors**: Thijs van Ede, Niek Khasuntev, Bas Steen and Andrea Continella
 
-The approach that aims to detect policy mis-configurations by modeling policies as a graph, that connects
+The approach that aims to detect policy mis-configurations by modelling policies as a graph, that connects
 entities to policies, policies to actions, and actions to resources. The intuition is that an overly permissive
 policy will have many direct connections to allowed actions and overly restrictive will have many connections
-to disallowed. This approach then uses Node2Vec to create embeddings to each node in the graph and 
+disallowed. This approach then uses Node2Vec to create embeddings to each node in the graph and 
 use anomaly detection. 
 
 ***
@@ -220,7 +220,7 @@ behind this approach is to extract components from the policies (e.g., principal
 a graph connecting nodes encoding different entities. Graph queries can then be used to identify relationships 
 between different components, e.g., can an attacker access a bucket and so on._
 
-_The [Grasp](https://github.com/wspr-ncsu/grasp) system has been implemented in Prolog and available via Github._
+_The [Grasp](https://github.com/wspr-ncsu/grasp) system has been implemented in Prolog and available via GitHub._
 
 [Short Video](https://www.youtube.com/watch?v=FKFLyympIwI)
 
@@ -231,7 +231,7 @@ _The [Grasp](https://github.com/wspr-ncsu/grasp) system has been implemented in 
 **Authors**: Zhixing Xu, Shengjian Guo, Oksana Tkachuk, Saeed Nejati, Niloofar Razavi, George Argyros
 
 A fairly high-level paper reasoning about a security practice when deploying and securing systems in the AWS Cloud
-environment. The paper also talks about ontology-based modeling of resources/attributes and their analysis using Zelkova 
+environment. The paper also talks about ontology-based modelling of resources/attributes and their analysis using Zelkova 
 and Apache Jena (even though not much concrete details are provided).
 
 ***
@@ -299,8 +299,8 @@ actions.
 
 #### [CloudSec: An Extensible Automated Reasoning Framework for Cloud Security Policies](https://link.springer.com/chapter/10.1007/978-3-031-56950-0_23), ACR 2024
 
-_This tool paper describes [cloudsec](https://github.com/applyfmsec/cloudsec), a Python-based API
-for formally analyzing security policies in cloud and API systems. Uses SMT-based encoding and
+_This tool paper describes [Cloudsec](https://github.com/applyfmsec/cloudsec), a Python-based API
+for formally analysing security policies in cloud and API systems. Uses SMT-based encoding and
 for the moment supports Z3 and CVC3 as back-ends. This system bares many similarities with Zelkova,
 with an attempt to make it more general and open-source. The key goal of the approach is to make
 this kind of analysis to users not familiar with SMT._
@@ -345,7 +345,7 @@ requirements.
 
 ***
 
-#### [Detecting multi-step IAM attacks in AWS environments via model checking](https://www.usenix.org/conference/usenixsecurity23/presentation/shevrin), SEC 2023
+#### [Detecting multistep IAM attacks in AWS environments via model checking](https://www.usenix.org/conference/usenixsecurity23/presentation/shevrin), SEC 2023
 
 **Authors**: Ilia Shevrin, Oded Margalit
 
@@ -375,7 +375,7 @@ for the purpose of validating consistency of policies.
 ###### Intra-Firewall Anomaly Classification
 1. **Shadowing**. A rule is shadowed when a previous rule matches all the packets that match this rule, such that the-shadowed rule will never be activated. 
 2. **Correlation**. Two rules are correlated if they have different filtering actions, and the first rule matches some packets that match the second rule and the second rule matches some packets that match the first rule. F
-3. **Generalization**. A rule is a generalisation of a preceding rule if they have different actions, and if the first rule can match all the packets that match the second rule.
+3. **Generalisation**. A rule is a generalisation of a preceding rule if they have different actions, and if the first rule can match all the packets that match the second rule.
 4. **Redundancy**. A redundant rule performs the same action on the same packets as another rule such that if the redundant rule is removed, the security policy will not be affected.
 5. **Irrelevance**. A filtering rule in a firewall is irrelevant if this rule cannot match any traffic that might flow through this firewall.
 
@@ -387,7 +387,7 @@ for the purpose of validating consistency of policies.
 
 ***
 
-#### [Analyzing XACML Policies Using Answer Set Programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
+#### [Analysing XACML Policies Using Answer Set Programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
 
 **Authors**: Mohsen Rezvani, David Rajaratnam, Aleksandar Ignjatovic, Maurice Pagnucco & Sanjay Jha 
 
