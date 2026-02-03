@@ -343,9 +343,23 @@ This paper presents a case study using Google IAM that formally define RBAC acce
 encodes several use-cases via the NuSMV symbolic model checker and uses it to verity high-level
 requirements.
 
-### To Review
+***
 
-#### [Detecting multi-step IAM attacks in AWS environments via model checking](https://dl.acm.org/doi/10.5555/3620237.3620574), SEC 2023
+#### [Detecting multi-step IAM attacks in AWS environments via model checking](https://www.usenix.org/conference/usenixsecurity23/presentation/shevrin), SEC 2023
+
+**Authors**: Ilia Shevrin, Oded Margalit
+
+The paper considers a number of discovered 
+[attack vectors](https://github.com/RhinoSecurityLabs/AWS-IAM-Privilege-Escalation) in AWS IAM 
+system discovered by Rhino Security Labs. Rather than perform static analysis (e.g., 
+[Pacu](https://github.com/RhinoSecurityLabs/pacu)) the paper proposes a model-checking approach
+and constructs a transition system (finite-state boolean model) with actions (potentially 
+exploitable by the attackers) are assigned semantics from an adversarial point of view.
+A model-checker looks for traces in the transition system, and if one that matches the property
+(i.e., an attack) can be found the vulnerability is reported and the offending trace is produced.
+This approach has been implemented using the Z3. 
+
+***
 
 #### [Analyzing XACML Policies Using Answer Set Programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
 

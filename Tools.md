@@ -15,3 +15,7 @@ CloudSec (cloudsecpy on PyPI) is a library and toolkit for formally analyzing se
 [Grasp](https://github.com/wspr-ncsu/grasp) 
 
 Graph-based verification of access control policies.
+
+[Pacu](https://github.com/RhinoSecurityLabs/pacu)
+
+Open-source AWS exploitation framework, designed for offensive security testing against cloud environments.
