@@ -385,11 +385,20 @@ for the purpose of validating consistency of policies.
 3. **Redundancy**. A redundancy anomaly occurs if a downstream firewall denies the network traffic already blocked by an upstream firewall.
 4. **Correlation**. A correlation anomaly occurs as a result of having two correlated rules in the upstream and downstream firewalls.
 
+***
+
+#### [Analyzing XACML Policies Using Answer Set Programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
+
+**Authors**: Mohsen Rezvani, David Rajaratnam, Aleksandar Ignjatovic, Maurice Pagnucco & Sanjay Jha 
+
+This work focuses on various aspects of XACML policy analysis using answer-set programming as the underlying engine.
+The paper describes relevant answer-set encoding and querying for ASP (implemented in [Clingo](https://potassco.org/clingo)).
+An important aspect of this work is that it also focuses on the analysis of the policies themselves, such
+as redundancy, completeness, change-impact analysis, subsumption and others.
+
 ### To Review
 
 #### [A Knowledge Graph-Based Consistency Detection Method for Network Security Policies](https://doi.org/10.3390/app14188415), Appl. Sci. 2024
-
-#### [Analyzing XACML Policies Using Answer Set Programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
 
 #### [A General Approach to Network Configuration Analysis](https://dl.acm.org/doi/10.5555/2789770.2789803), NSDI 2015 
 
