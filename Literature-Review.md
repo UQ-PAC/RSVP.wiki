@@ -361,9 +361,35 @@ This approach has been implemented using the Z3.
 
 ***
 
-#### [Analyzing XACML Policies Using Answer Set Programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
+[Discovery of policy anomalies in distributed firewalls](https://ieeexplore.ieee.org/document/1354680), IEEE INFOCOM 2004
+
+**Authors**: E.S. Al-Shaer; H.H. Hamed
+
+This work focuses on network security and proposes a way to discover anomalies (inconsistencies) in
+security policies w.r.t. firewalls and packet filtering. This approach uses state diagrams to model
+networking policies and describes algorithms to detect such anomalies. Most interesting part of this
+work in my opinion, is not the approach itself, but a formal classification of policy anomalies 
+within a single policy and across multiple policies. This classification can be highly relevant
+for the purpose of validating consistency of policies.
+
+###### Intra-Firewall Anomaly Classification
+1. **Shadowing**. A rule is shadowed when a previous rule matches all the packets that match this rule, such that the-shadowed rule will never be activated. 
+2. **Correlation**. Two rules are correlated if they have different filtering actions, and the first rule matches some packets that match the second rule and the second rule matches some packets that match the first rule. F
+3. **Generalization**. A rule is a generalisation of a preceding rule if they have different actions, and if the first rule can match all the packets that match the second rule.
+4. **Redundancy**. A redundant rule performs the same action on the same packets as another rule such that if the redundant rule is removed, the security policy will not be affected.
+5. **Irrelevance**. A filtering rule in a firewall is irrelevant if this rule cannot match any traffic that might flow through this firewall.
+
+###### Inter-Firewall Anomaly Classification
+1. **Shadowing**. A shadowing anomaly occurs if an upstream firewall blocks the network traffic accepted by a downstream firewall.
+2. **Spuriousness**. A spuriousness anomaly occurs if an upstream firewall permits the network traffic denied by a downstream firewall.
+3. **Redundancy**. A redundancy anomaly occurs if a downstream firewall denies the network traffic already blocked by an upstream firewall.
+4. **Correlation**. A correlation anomaly occurs as a result of having two correlated rules in the upstream and downstream firewalls.
+
+### To Review
 
 #### [A Knowledge Graph-Based Consistency Detection Method for Network Security Policies](https://doi.org/10.3390/app14188415), Appl. Sci. 2024
+
+#### [Analyzing XACML Policies Using Answer Set Programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
 
 #### [A General Approach to Network Configuration Analysis](https://dl.acm.org/doi/10.5555/2789770.2789803), NSDI 2015 
 
