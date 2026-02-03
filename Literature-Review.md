@@ -361,7 +361,7 @@ This approach has been implemented using the Z3.
 
 ***
 
-[Discovery of policy anomalies in distributed firewalls](https://ieeexplore.ieee.org/document/1354680), IEEE INFOCOM 2004
+#### [Discovery of policy anomalies in distributed firewalls](https://ieeexplore.ieee.org/document/1354680), IEEE INFOCOM 2004
 
 **Authors**: E.S. Al-Shaer; H.H. Hamed
 
