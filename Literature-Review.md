@@ -402,16 +402,13 @@ as redundancy, completeness, change-impact analysis, subsumption and others.
 
 #### [A General Approach to Network Configuration Analysis](https://dl.acm.org/doi/10.5555/2789770.2789803), NSDI 2015 
 
-#### [Toward Agentic IAM: A Probabilistic Authorization Framework for Least Privilege AI Workflows](https://dl.acm.org/doi/10.1145/3773276.3776564), BDCAT 2025
+#### [IAM Role Diet: A Scalable Approach to Detecting RBAC Data Inefficiencies](https://ieeexplore.ieee.org/document/11068381)
 
 #### [Identity and Access Management Metrics: A Systematic Review](https://dl.acm.org/doi/epdf/10.1145/3788858)
 
 #### [Current Research and Open Problems in Attribute-Based Access Control](https://dl.acm.org/doi/10.1145/3007204)
 
-#### [IAM Role Diet: A Scalable Approach to Detecting RBAC Data Inefficiencies](https://ieeexplore.ieee.org/document/11068381)
-
-(This may be beyond the scope of the initial prototype.)
+### (Potentially) beyond the scope of the initial prototype
 
 #### [AcVerifier: Cross-Domain Access Control Verification via Hybrid Static and Dynamic Analysis](https://ieeexplore.ieee.org/document/10885133/), ISPA 2024
-
-(This may be beyond the scope of the initial prototype.)
+#### [Toward Agentic IAM: A Probabilistic Authorization Framework for Least Privilege AI Workflows](https://dl.acm.org/doi/10.1145/3773276.3776564), BDCAT 2025
