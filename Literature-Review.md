@@ -333,13 +333,23 @@ map bit vectors over a set of variables to a finite set of results. This approac
 to produce counter-examples (as requests) that led to the discovered violation. The latter has the ability
 to compare two security policies and summarise differences between the two (e.g., additional permissions granted)._
 
+***
+
+#### [Model Checking Access Control Policies: A Case Study using Google Cloud IAM](https://arxiv.org/abs/2303.16688), xArchiv 2023
+
+**Authors** : Antonios Gouglidis, Anna Kagia, Vincent C. Hu
+
+This paper presents a case study using Google IAM that formally define RBAC access-control model,
+encodes several use-cases via the NuSMV symbolic model checker and uses it to verity high-level
+requirements.
+
 ### To Review
+
+#### [Detecting multi-step IAM attacks in AWS environments via model checking](https://dl.acm.org/doi/10.5555/3620237.3620574), SEC 2023
 
 #### [Analyzing XACML Policies Using Answer Set Programming](https://dl.acm.org/doi/10.1007/s10207-018-0421-5), International Journal of Information Security 2019
 
 #### [A Knowledge Graph-Based Consistency Detection Method for Network Security Policies](https://doi.org/10.3390/app14188415), Appl. Sci. 2024
-
-#### [Model Checking Access Control Policies: A Case Study using Google Cloud IAM](https://arxiv.org/abs/2303.16688), xArchiv 2023
 
 #### [A General Approach to Network Configuration Analysis](https://dl.acm.org/doi/10.5555/2789770.2789803), NSDI 2015 
 
