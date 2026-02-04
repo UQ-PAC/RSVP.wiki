@@ -398,6 +398,10 @@ as redundancy, completeness, change-impact analysis, subsumption and others.
 
 ### To Review
 
+#### [A Formal Approach for the Identification of Authorization Policy Conflicts within Multi-Cloud Environments](https://dl.acm.org/doi/10.1007/s10723-022-09606-1)
+
+#### [Attribute-Based Policy Evaluation Using Constraints Specification Language and Conflict Detections](https://onlinelibrary.wiley.com/doi/10.1155/2022/5408470), Mobile Information Systems 2022
+
 #### [A Knowledge Graph-Based Consistency Detection Method for Network Security Policies](https://doi.org/10.3390/app14188415), Appl. Sci. 2024
 
 #### [A General Approach to Network Configuration Analysis](https://dl.acm.org/doi/10.5555/2789770.2789803), NSDI 2015 
