@@ -1,8 +1,11 @@
 ## Ideas for Policy Design Tools in the RSVP project
 
-### Pre-analysis Assumptions
+### Pre-analysis Assumptions / Terminology
 
-+ **Closed-world analysis** An analysis where the entity set is known and finite.
++ ***Policies and Policy sets*. We assume that a system (whole of or a part of it) is protected
+  by a set of security policies combined into a set (policy-set) comprising individual policies  
+  (such as permit or forbid rules).
++ **Closed-world analysis**. An analysis where the entity set is known and finite.
   This should make analysis more practical and scalable. A drawback of the approach is that the analysis
   result becomes invalid with the introduction of new principals or resources.
 + **Established security boundaries**. For a system under analysis the set of security-related invariants 
@@ -23,11 +26,13 @@
 
 ### Ideas for Cloud Security Tooling
 
-#### 1. Policy Set Consistency Checks
+#### 1. Policy Set Consistency Checks / Anomaly detection
 
 Given a set of security policies _P_ we can identify and flag conflicts and redundancies within _P_.
 For instance, a policy subsuming other policy can be removed. Since redundancy can be intentional
 the tool should allow annotating decisions and exclude exceptions from future analysis.
+[Prior work](https://ieeexplore.ieee.org/document/1354680) established and classified different 
+types of inconsistencies (also known as anomalies).
 
 We can also establish general _well-formedness_ criteria for a set of policies. 
 For instance: _all resources should be covered by policies_. 
@@ -37,6 +42,16 @@ should be denied. I have not come across a convincing example of
 this kind of inconsistency (and I do not know whether that could apply to Cedar policies), but 
 [this paper](https://ieeexplore.ieee.org/document/9824517) indicates that such inconsistencies 
 could potentially arise due to inheritance relationships between attributes. 
+
+With respect to policy anomaly detection we can consider two broad cases:
+- **Intra-policy anomalies** (anomalies within a policy set). Cedar has clear semantics with respect
+    to evaluating requests. In this regard we can only reason about properties such
+    as redundancy or inclusion. Permit/forbid conflicts are always resolved in favour of forbid,
+    and as such can be considered part of the policy design.
+- **Inter-policy anomalies** (anomalies arising due to a join of several policy set). In addition to
+    redundancy and inclusion, we can consider policy conflicts as different decisions of different
+    policy set for some request. In a simple scenario, some request _r_ can be explicitly allowed
+    by the policy set _P<sub>1</sub>_ but forbidden by the policy set _P<sub>2</sub>_. 
 
 #### 2. Security Boundaries Compliance
 
@@ -97,4 +112,3 @@ to understand principal permissions in a given context. E.g., who has access to 
 what actions can be performed on a particular resource and so forth. On a similar note, we can 
 reason about the level of protection of similar components, e.g., which policies restrict access
 to a given resource, are all resources protected etc.
-
