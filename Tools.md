@@ -36,6 +36,7 @@ Policy 1 and Policy 2 do not subsume each other.
 ```
 
 The result above means that Policy 1 and Policy 2 are incomparable, which happens if both formulas, i.e. Policy 1 ⇏ Policy 2 and Policy 2 ⇏ Policy 1, are satisfiable.
+In this case, the individual results "can be used to determine which policy is objectively more permissive (total requests allowed)", i.e. Policy 1 is more permissive than Policy 2.
 
 Important notes:
 - Quacky: Always uses `abc -bs <values>`, i.e. model count string length bound.
