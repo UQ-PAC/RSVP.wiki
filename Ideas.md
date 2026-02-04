@@ -19,10 +19,15 @@
 
 ### Development Tools 
 + Development language: Java 21+
-+ SMT Solvers: Z3, CVC5
-+ SAT Solver: Sat4J
-+ Datalog: Souffle
 + Target Policy Language: Cedar
+
+### Analysis Tools 
++ SMT: [Z3](https://microsoft.github.io/z3guide/docs/logic/intro/)
++ SAT: [Sat4J](http://www.sat4j.org/)
++ Datalog: [Souffle](https://souffle-lang.github.io/)
++ Answer-set Programming: [Potasco](https://potassco.org/)
++ Relational Model Finder: [Kodkod](https://emina.github.io/kodkod/)
++ Prolog: [SWI-Prolog](https://github.com/SWI-Prolog)
 
 ### Ideas for Cloud Security Tooling
 
@@ -76,6 +81,13 @@ can an attacker connect to a private subnet) and it can be extended to reason ab
 properties that go beyond reachability queries. Some of these ideas has been explored 
 [here](https://www.amazon.science/publications/reachability-analysis-for-aws-based-networks) and 
 [here](https://dl.acm.org/doi/10.1145/3589334.3645436).
+
+Since we are considering closed-world, that operates on a given set of facts, it should be
+possible to encode these problems using datalog or answer-set programming. I have seen 
+techniques to analyse policy anomalies using ASP, but I have not yet seen techniques leveraging
+datalog for verification-like tasks. The attractive side of this kind of analysis is that
+it can produce a collection of answers (rather than a single counter-example). In addition
+tools such as Souffle are known to scale to large problem sizes.
 
 #### 3. Computing & Visualising Policy Dependencies
 
