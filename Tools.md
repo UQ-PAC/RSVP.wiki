@@ -38,9 +38,9 @@ Policy 1 and Policy 2 do not subsume each other.
 The result above means that Policy 1 and Policy 2 are incomparable, which happens if both formulas, i.e. Policy 1 ⇏ Policy 2 and Policy 2 ⇏ Policy 1, are satisfiable.
 
 Important notes:
-- ABC: Regular constraints result in precise solution; Otherwise, in overapproximation. See [vlab-cs-ucsb/ABC/issues/10](https://github.com/vlab-cs-ucsb/ABC/issues/10#issuecomment-2676227774).
 - Quacky: Always uses `abc -bs <values>`, i.e. model count string length bound.
-- [Eiers2022](https://dl.acm.org/doi/10.1145/3510003.3510233): Assumptions over valid characters and lengths for resources (object's [Key](https://docs.aws.amazon.com/AmazonS3/latest/API/API_Object.html) or user's [UserId](https://docs.aws.amazon.com/singlesignon/latest/IdentityStoreAPIReference/API_User.html)) do not match AWS S3 requirements.
+- ABC: Regular constraints result in precise solution; Otherwise, in overapproximation. Moreover, overapproximation may happen if ABC needs to convert string to integer variables or integer to string variables. In any case of overapproximation, ABC returns SAT when its actually UNSAT. One way of overcoming this would be to only use integers, thus avoiding conversions, but Quacky always uses strings. See [vlab-cs-ucsb/ABC/issues/10](https://github.com/vlab-cs-ucsb/ABC/issues/10#issuecomment-2676227774) for more details.
+- [Eiers2022](https://dl.acm.org/doi/10.1145/3510003.3510233): Assumptions over valid characters and lengths for resources (object's [Key](https://docs.aws.amazon.com/AmazonS3/latest/API/API_Object.html) or user's [UserId](https://docs.aws.amazon.com/singlesignon/latest/IdentityStoreAPIReference/API_User.html)) do not match all of AWS S3 requirements.
 
 ***
 
