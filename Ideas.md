@@ -2,7 +2,7 @@
 
 ### Pre-analysis Assumptions / Terminology
 
-+ ***Policies and Policy sets*. We assume that a system (whole of or a part of it) is protected
++ **Policies and Policy sets**. We assume that a system (whole of or a part of it) is protected
   by a set of security policies combined into a set (policy-set) comprising individual policies  
   (such as permit or forbid rules).
 + **Closed-world analysis**. An analysis where the entity set is known and finite.
