@@ -43,7 +43,7 @@ this kind of inconsistency (and I do not know whether that could apply to Cedar 
 [this paper](https://ieeexplore.ieee.org/document/9824517) indicates that such inconsistencies 
 could potentially arise due to inheritance relationships between attributes. 
 
-With respect to policy anomaly detection we can consider two broad cases:
+For policy anomaly detection we can consider two broad cases:
 - **Intra-policy anomalies** (anomalies within a policy set). Cedar has clear semantics with respect
     to evaluating requests. In this regard we can only reason about properties such
     as redundancy or inclusion. Permit/forbid conflicts are always resolved in favour of forbid,
@@ -52,6 +52,12 @@ With respect to policy anomaly detection we can consider two broad cases:
     redundancy and inclusion, we can consider policy conflicts as different decisions of different
     policy set for some request. In a simple scenario, some request _r_ can be explicitly allowed
     by the policy set _P<sub>1</sub>_ but forbidden by the policy set _P<sub>2</sub>_. 
+ 
+A few years back an interesting and quite compelling case of using answer-set programming has 
+been put forward ([for XACML]((https://dl.acm.org/doi/10.1007/s10207-018-0421-5))). Given that
+ASP can reason about sets of answers (rather than individual solution) makes this approach quite
+relevant for encoding policy consistency problems. With some modification this can probably be
+adopted for Datalog or SMT.
 
 #### 2. Security Boundaries Compliance
 
