@@ -19,3 +19,7 @@ Graph-based verification of access control policies.
 [Pacu](https://github.com/RhinoSecurityLabs/pacu)
 
 Open-source AWS exploitation framework, designed for offensive security testing against cloud environments.
+
+[xacBench](https://github.com/nassirim/xacBench)
+
+Automatic synthesis of XACML policies.
